@@ -1,0 +1,609 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		287D1E102FBEAF7F007A70DC /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 287D1E0F2FBEAF7F007A70DC /* Alamofire */; };
+		287D1E132FBEAFA6007A70DC /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = 287D1E122FBEAFA6007A70DC /* AppsFlyerLib-Static */; };
+		6333C42CDCD0165C06D727A1 /* Pods_LightAid.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4B876D5D3375C408D2FF234 /* Pods_LightAid.framework */; };
+		FEBAFA892FBD94E100119F22 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEBAFA7D2FBD94E100119F22 /* AppDelegate.swift */; };
+		FEBAFA8B2FBD94E100119F22 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEBAFA852FBD94E100119F22 /* SceneDelegate.swift */; };
+		FEBAFA8D2FBD94E100119F22 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FEBAFA7E2FBD94E100119F22 /* Assets.xcassets */; };
+		FEBAFA8F2FBD94E100119F22 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FEBAFA812FBD94E100119F22 /* LaunchScreen.storyboard */; };
+		LA00012FBD9500100119F22 /* MahjongTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00022FBD9500100119F22 /* MahjongTile.swift */; };
+		LA00032FBD9500100119F22 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00042FBD9500100119F22 /* Player.swift */; };
+		LA00052FBD9500100119F22 /* RoundScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00062FBD9500100119F22 /* RoundScore.swift */; };
+		LA00072FBD9500100119F22 /* GameData.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00082FBD9500100119F22 /* GameData.swift */; };
+		LA00092FBD9500100119F22 /* GameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA000A2FBD9500100119F22 /* GameStore.swift */; };
+		LA000B2FBD9500100119F22 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA000C2FBD9500100119F22 /* AppTheme.swift */; };
+		LA000D2FBD9500100119F22 /* BackgroundDecorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA000E2FBD9500100119F22 /* BackgroundDecorView.swift */; };
+		LA000F2FBD9500100119F22 /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00102FBD9500100119F22 /* MainTabBarController.swift */; };
+		LA00112FBD9500100119F22 /* PlayersViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00122FBD9500100119F22 /* PlayersViewController.swift */; };
+		LA00132FBD9500100119F22 /* TilesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00142FBD9500100119F22 /* TilesViewController.swift */; };
+		LA00152FBD9500100119F22 /* ProbabilityViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00162FBD9500100119F22 /* ProbabilityViewController.swift */; };
+		LA00172FBD9500100119F22 /* ScoresViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA00182FBD9500100119F22 /* ScoresViewController.swift */; };
+		LA00192FBD9500100119F22 /* MahjongTileCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA001A2FBD9500100119F22 /* MahjongTileCell.swift */; };
+		LA001B2FBD9500100119F22 /* PlayerTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA001C2FBD9500100119F22 /* PlayerTableCell.swift */; };
+		LA001D2FBD9500100119F22 /* ProbabilityTileCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = LA001E2FBD9500100119F22 /* ProbabilityTileCell.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2FD9047D706CFF23FD9436CB /* Pods-LightAid.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LightAid.release.xcconfig"; path = "Target Support Files/Pods-LightAid/Pods-LightAid.release.xcconfig"; sourceTree = "<group>"; };
+		912FD87D303ED09ECC9383CD /* Pods-LightAid.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LightAid.debug.xcconfig"; path = "Target Support Files/Pods-LightAid/Pods-LightAid.debug.xcconfig"; sourceTree = "<group>"; };
+		E4B876D5D3375C408D2FF234 /* Pods_LightAid.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_LightAid.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEBAFA622FBD94C400119F22 /* LightAid.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LightAid.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEBAFA7D2FBD94E100119F22 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FEBAFA7E2FBD94E100119F22 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FEBAFA7F2FBD94E100119F22 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FEBAFA802FBD94E100119F22 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FEBAFA852FBD94E100119F22 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		LA00022FBD9500100119F22 /* MahjongTile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MahjongTile.swift; sourceTree = "<group>"; };
+		LA00042FBD9500100119F22 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		LA00062FBD9500100119F22 /* RoundScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundScore.swift; sourceTree = "<group>"; };
+		LA00082FBD9500100119F22 /* GameData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameData.swift; sourceTree = "<group>"; };
+		LA000A2FBD9500100119F22 /* GameStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStore.swift; sourceTree = "<group>"; };
+		LA000C2FBD9500100119F22 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		LA000E2FBD9500100119F22 /* BackgroundDecorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundDecorView.swift; sourceTree = "<group>"; };
+		LA00102FBD9500100119F22 /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarController.swift; sourceTree = "<group>"; };
+		LA00122FBD9500100119F22 /* PlayersViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayersViewController.swift; sourceTree = "<group>"; };
+		LA00142FBD9500100119F22 /* TilesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TilesViewController.swift; sourceTree = "<group>"; };
+		LA00162FBD9500100119F22 /* ProbabilityViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbabilityViewController.swift; sourceTree = "<group>"; };
+		LA00182FBD9500100119F22 /* ScoresViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoresViewController.swift; sourceTree = "<group>"; };
+		LA001A2FBD9500100119F22 /* MahjongTileCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MahjongTileCell.swift; sourceTree = "<group>"; };
+		LA001C2FBD9500100119F22 /* PlayerTableCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerTableCell.swift; sourceTree = "<group>"; };
+		LA001E2FBD9500100119F22 /* ProbabilityTileCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbabilityTileCell.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		287D1E1D2FBEAFE9007A70DC /* New Group 2 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "New Group 2";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FEBAFA5F2FBD94C400119F22 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6333C42CDCD0165C06D727A1 /* Pods_LightAid.framework in Frameworks */,
+				287D1E102FBEAF7F007A70DC /* Alamofire in Frameworks */,
+				287D1E132FBEAFA6007A70DC /* AppsFlyerLib-Static in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9D5964F00CD1A3764137FAF1 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				912FD87D303ED09ECC9383CD /* Pods-LightAid.debug.xcconfig */,
+				2FD9047D706CFF23FD9436CB /* Pods-LightAid.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		B2E3BC20441E32D4B84BB1A2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4B876D5D3375C408D2FF234 /* Pods_LightAid.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FEBAFA592FBD94C400119F22 = {
+			isa = PBXGroup;
+			children = (
+				FEBAFA872FBD94E100119F22 /* LightAid */,
+				FEBAFA632FBD94C400119F22 /* Products */,
+				9D5964F00CD1A3764137FAF1 /* Pods */,
+				B2E3BC20441E32D4B84BB1A2 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FEBAFA632FBD94C400119F22 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FEBAFA622FBD94C400119F22 /* LightAid.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FEBAFA872FBD94E100119F22 /* LightAid */ = {
+			isa = PBXGroup;
+			children = (
+				FEBAFA7D2FBD94E100119F22 /* AppDelegate.swift */,
+				FEBAFA852FBD94E100119F22 /* SceneDelegate.swift */,
+				287D1E1D2FBEAFE9007A70DC /* New Group 2 */,
+				LA00202FBD9500100119F22 /* Models */,
+				LA00212FBD9500100119F22 /* Services */,
+				LA00222FBD9500100119F22 /* Utilities */,
+				LA00232FBD9500100119F22 /* Views */,
+				LA00242FBD9500100119F22 /* Controllers */,
+				FEBAFA7E2FBD94E100119F22 /* Assets.xcassets */,
+				FEBAFA7F2FBD94E100119F22 /* Info.plist */,
+				FEBAFA812FBD94E100119F22 /* LaunchScreen.storyboard */,
+			);
+			path = LightAid;
+			sourceTree = "<group>";
+		};
+		LA00202FBD9500100119F22 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				LA00022FBD9500100119F22 /* MahjongTile.swift */,
+				LA00042FBD9500100119F22 /* Player.swift */,
+				LA00062FBD9500100119F22 /* RoundScore.swift */,
+				LA00082FBD9500100119F22 /* GameData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		LA00212FBD9500100119F22 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				LA000A2FBD9500100119F22 /* GameStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		LA00222FBD9500100119F22 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				LA000C2FBD9500100119F22 /* AppTheme.swift */,
+				LA000E2FBD9500100119F22 /* BackgroundDecorView.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		LA00232FBD9500100119F22 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				LA001A2FBD9500100119F22 /* MahjongTileCell.swift */,
+				LA001C2FBD9500100119F22 /* PlayerTableCell.swift */,
+				LA001E2FBD9500100119F22 /* ProbabilityTileCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		LA00242FBD9500100119F22 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				LA00102FBD9500100119F22 /* MainTabBarController.swift */,
+				LA00122FBD9500100119F22 /* PlayersViewController.swift */,
+				LA00142FBD9500100119F22 /* TilesViewController.swift */,
+				LA00162FBD9500100119F22 /* ProbabilityViewController.swift */,
+				LA00182FBD9500100119F22 /* ScoresViewController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FEBAFA612FBD94C400119F22 /* LightAid */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FEBAFA782FBD94C600119F22 /* Build configuration list for PBXNativeTarget "LightAid" */;
+			buildPhases = (
+				7291403907D4A61055FBDEFD /* [CP] Check Pods Manifest.lock */,
+				FEBAFA5E2FBD94C400119F22 /* Sources */,
+				FEBAFA5F2FBD94C400119F22 /* Frameworks */,
+				FEBAFA602FBD94C400119F22 /* Resources */,
+				A8309CC67055F4C1060B2074 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				287D1E1D2FBEAFE9007A70DC /* New Group 2 */,
+			);
+			name = LightAid;
+			productName = LightAid;
+			productReference = FEBAFA622FBD94C400119F22 /* LightAid.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FEBAFA5A2FBD94C400119F22 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					FEBAFA612FBD94C400119F22 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = FEBAFA5D2FBD94C400119F22 /* Build configuration list for PBXProject "LightAid" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FEBAFA592FBD94C400119F22;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				287D1E0E2FBEAF7F007A70DC /* XCRemoteSwiftPackageReference "Alamofire" */,
+				287D1E112FBEAFA6007A70DC /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FEBAFA632FBD94C400119F22 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FEBAFA612FBD94C400119F22 /* LightAid */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FEBAFA602FBD94C400119F22 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEBAFA8D2FBD94E100119F22 /* Assets.xcassets in Resources */,
+				FEBAFA8F2FBD94E100119F22 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7291403907D4A61055FBDEFD /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-LightAid-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A8309CC67055F4C1060B2074 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LightAid/Pods-LightAid-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LightAid/Pods-LightAid-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-LightAid/Pods-LightAid-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FEBAFA5E2FBD94C400119F22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEBAFA892FBD94E100119F22 /* AppDelegate.swift in Sources */,
+				FEBAFA8B2FBD94E100119F22 /* SceneDelegate.swift in Sources */,
+				LA00012FBD9500100119F22 /* MahjongTile.swift in Sources */,
+				LA00032FBD9500100119F22 /* Player.swift in Sources */,
+				LA00052FBD9500100119F22 /* RoundScore.swift in Sources */,
+				LA00072FBD9500100119F22 /* GameData.swift in Sources */,
+				LA00092FBD9500100119F22 /* GameStore.swift in Sources */,
+				LA000B2FBD9500100119F22 /* AppTheme.swift in Sources */,
+				LA000D2FBD9500100119F22 /* BackgroundDecorView.swift in Sources */,
+				LA000F2FBD9500100119F22 /* MainTabBarController.swift in Sources */,
+				LA00112FBD9500100119F22 /* PlayersViewController.swift in Sources */,
+				LA00132FBD9500100119F22 /* TilesViewController.swift in Sources */,
+				LA00152FBD9500100119F22 /* ProbabilityViewController.swift in Sources */,
+				LA00172FBD9500100119F22 /* ScoresViewController.swift in Sources */,
+				LA00192FBD9500100119F22 /* MahjongTileCell.swift in Sources */,
+				LA001B2FBD9500100119F22 /* PlayerTableCell.swift in Sources */,
+				LA001D2FBD9500100119F22 /* ProbabilityTileCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FEBAFA812FBD94E100119F22 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FEBAFA802FBD94E100119F22 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FEBAFA792FBD94C600119F22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 912FD87D303ED09ECC9383CD /* Pods-LightAid.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LightAid/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Light Aid";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to use your camera to take photos";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need your consent to save the data infographics generated within the app to your photo album.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need your consent to save the data infographics generated within the app to your photo album.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We will use your data to enhance your user experience and provide personalized advertising services";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Light.Aide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FEBAFA7A2FBD94C600119F22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2FD9047D706CFF23FD9436CB /* Pods-LightAid.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LightAid/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Light Aid";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to use your camera to take photos";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need your consent to save the data infographics generated within the app to your photo album.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need your consent to save the data infographics generated within the app to your photo album.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We will use your data to enhance your user experience and provide personalized advertising services";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Light.Aide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FEBAFA7B2FBD94C600119F22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FEBAFA7C2FBD94C600119F22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FEBAFA5D2FBD94C400119F22 /* Build configuration list for PBXProject "LightAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FEBAFA7B2FBD94C600119F22 /* Debug */,
+				FEBAFA7C2FBD94C600119F22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FEBAFA782FBD94C600119F22 /* Build configuration list for PBXNativeTarget "LightAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FEBAFA792FBD94C600119F22 /* Debug */,
+				FEBAFA7A2FBD94C600119F22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		287D1E0E2FBEAF7F007A70DC /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.0;
+			};
+		};
+		287D1E112FBEAFA6007A70DC /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.18.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		287D1E0F2FBEAF7F007A70DC /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 287D1E0E2FBEAF7F007A70DC /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		287D1E122FBEAFA6007A70DC /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 287D1E112FBEAFA6007A70DC /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FEBAFA5A2FBD94C400119F22 /* Project object */;
+}

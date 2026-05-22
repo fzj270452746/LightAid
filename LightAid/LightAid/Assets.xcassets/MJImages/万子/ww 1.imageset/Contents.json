@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "filename": "downloaded-image-2_副本2_12_meitu_1_meitu.jpg",
+      "idiom": "universal",
+      "scale": "1x"
+    },
+    {
+      "idiom": "universal",
+      "scale": "2x",
+      "filename": "downloaded-image-2_副本2_12_meitu_1_meitu@2x.jpg"
+    },
+    {
+      "idiom": "universal",
+      "scale": "3x",
+      "filename": "downloaded-image-2_副本2_12_meitu_1_meitu@3x.jpg"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

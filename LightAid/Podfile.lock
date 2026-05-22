@@ -1,0 +1,26 @@
+PODS:
+  - Charts (4.1.0):
+    - Charts/Core (= 4.1.0)
+  - Charts/Core (4.1.0):
+    - SwiftAlgorithms (~> 1.0)
+  - Kingfisher (8.8.0)
+  - SwiftAlgorithms (1.0.0)
+
+DEPENDENCIES:
+  - Charts
+  - Kingfisher
+
+SPEC REPOS:
+  trunk:
+    - Charts
+    - Kingfisher
+    - SwiftAlgorithms
+
+SPEC CHECKSUMS:
+  Charts: ce0768268078eee0336f122c3c4ca248e4e204c5
+  Kingfisher: beeaf65ed57dfa710d416aea4093277e8a9b1968
+  SwiftAlgorithms: 38dda4731d19027fdeee1125f973111bf3386b53
+
+PODFILE CHECKSUM: a7224161d37113a4b77fae1748e677193b4899f8
+
+COCOAPODS: 1.16.2

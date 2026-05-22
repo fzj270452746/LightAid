@@ -1,0 +1,2080 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0010277BD97F12014194C926DCDD31EE /* ImageDataProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC1B92C1520CB595AB4E421267EF9719 /* ImageDataProcessor.swift */; };
+		018BF8FBDF193ED7E07CFA09C069686E /* Marker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EF369481A46D6E274EE9D359F5EABB /* Marker.swift */; };
+		02FBD3FC97BADB5C4EB52AAC89FA8FE9 /* ImageView+Kingfisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = E918FB2995E1CFE013794A3B25E6BF65 /* ImageView+Kingfisher.swift */; };
+		04118F7F57DE8494C46620F76D646665 /* GraphicsContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DEC574FE789E1BCDF8156B73CFB427B /* GraphicsContext.swift */; };
+		07D090E7DE4D05701B4BE3CAE2DBE814 /* Animator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F928E265554EC2274D961BC0537DEA60 /* Animator.swift */; };
+		07D60674A485B707499449AAD75BEE92 /* TransformerHorizontalBarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82938CB06FD5FF4334F1927531CBEAEC /* TransformerHorizontalBarChart.swift */; };
+		09192B77ABC2F79C57532C07873CCAA4 /* AuthenticationChallengeResponsable.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE59C05CEF4CF3382DEF184F37DAAAF7 /* AuthenticationChallengeResponsable.swift */; };
+		0AA625478E51ED52D77712855B33B721 /* SwiftAlgorithms-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2DF0715486F5DFAD02AC7C40BD722C43 /* SwiftAlgorithms-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0AC955AD8AB4BD73B0F5EAC039629459 /* IndexAxisValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A8FE3F9689FA715D7A74B428006E517 /* IndexAxisValueFormatter.swift */; };
+		0B9C62365FF94838D433196A427F95AC /* KingfisherOptionsInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BEF1FA2867F854B2877B225CE5D0A88 /* KingfisherOptionsInfo.swift */; };
+		0BB94341C315EDD973B186594D877C6C /* FormatIndicatedCacheSerializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD168775C2F23B7D2540629A527161AE /* FormatIndicatedCacheSerializer.swift */; };
+		105533A5E1D4578E55EDF2A31BB92447 /* LineScatterCandleRadarRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 392BE20ED320C028AE859D89B7D1CF96 /* LineScatterCandleRadarRenderer.swift */; };
+		112CFA23CA8ED99EB7960C665EC532CE /* TriangleShapeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC09C77338E7D3B92B807D4DEF830DF6 /* TriangleShapeRenderer.swift */; };
+		154E9D808FA99F14920524A9B584B7E7 /* Fill.swift in Sources */ = {isa = PBXBuildFile; fileRef = F90139C5DB56C2D0F1A8C2D3DD6A303E /* Fill.swift */; };
+		16061F2E55E9B419765F41212BEE61D2 /* PieHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DBBC38FC35AEE8D83E1036C6A60CCDC /* PieHighlighter.swift */; };
+		163112D55804003D56A8540D88D6CD29 /* Kingfisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7504AF7D4147564F2A6D4AD7B8AD3C1 /* Kingfisher.swift */; };
+		16A85430E2BC3B0B985B165CE41AE6F6 /* Permutations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8204A55027A91ED489D8E7863AA5D782 /* Permutations.swift */; };
+		1705776A69DF89D0CD46D64A3D97DDE4 /* Indicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C85532B692420F428B037B2B3411A6D /* Indicator.swift */; };
+		1808CF5B1ACA0E2C2AEB9AE583725506 /* Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = B45CA1690F8E57965C78A51F51CCA870 /* Result.swift */; };
+		1942F9CC31F581A14804847A49431A5A /* Resource.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5F402E1D2492F6F810F032E3DCD200B /* Resource.swift */; };
+		19544EA6692ADB5D733C46E41E11996B /* Kingfisher-Kingfisher in Resources */ = {isa = PBXBuildFile; fileRef = C298ABB78D9B05529B89D8322DB2E7B0 /* Kingfisher-Kingfisher */; };
+		195A1AE5B047F1D361215841DF5D4FEE /* XShapeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E25055F35E012A1464738F64B218886D /* XShapeRenderer.swift */; };
+		196CD15C87BD7611768B81D968518893 /* BarLineScatterCandleBubbleChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE26F7EDE13F73A95EC656738EFEEA1A /* BarLineScatterCandleBubbleChartDataSet.swift */; };
+		19F9839D1AF44F3A37D38CC62D07C41B /* SwiftAlgorithms-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = FF70285F43FF2B4FF4476DFADB3CB3A3 /* SwiftAlgorithms-dummy.m */; };
+		19FDDED926D2E994434BFD65835416D4 /* Pods-LightAid-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F806BE7E1E0ED7DCF8B765F8D72BFB19 /* Pods-LightAid-dummy.m */; };
+		1A4AE218B16EB4DE4E2D7686923401CB /* ImageDownloaderDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB41C8419C0E273BE3BF35640D1BCFBB /* ImageDownloaderDelegate.swift */; };
+		1B0D8C7663C5FBDFB4344798B2374A7C /* PHLivePhotoView+Kingfisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD55645FCC9B2C081BF75ECE3D7C2CE5 /* PHLivePhotoView+Kingfisher.swift */; };
+		1B204084CAE9A0D646473D2978A75B1C /* RequestModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 387B23D9B97D0851405661B4323C18D7 /* RequestModifier.swift */; };
+		1C1DE77B23F40F6092BBE0209EF58562 /* ImageContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2D3728D85EE005B2BDC31BC380FE938 /* ImageContext.swift */; };
+		1E470EEABA47A7B2C49FE20F548987E9 /* Delegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E9D03A43D10A0FDA7EE328617DF1159 /* Delegate.swift */; };
+		1EA775F2F325FFB4DA9404757CDD84D9 /* CandleChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19AD9E7DC77007B9C8A52F5EE314E8FA /* CandleChartData.swift */; };
+		1EB2D14F470B09C01A2DFE1A40421CE3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7A3BFAF850432D08D1C6D10D5BA02F14 /* Foundation.framework */; };
+		21C9DD88E5AB89F1564CD0CD0F1C828D /* ComponentBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 224A4096548BAB21A890A12B5F59B831 /* ComponentBase.swift */; };
+		21F96BED2C261623EB8294B89CDFE4A0 /* AnimatedZoomViewJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95AA7E2A545953C5D9BEFEE2EEA77019 /* AnimatedZoomViewJob.swift */; };
+		226EF0CD2057A8928B01B3B3D36D8ABD /* RedirectHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D743D0922D834C5405FF7BA9CB4B333C /* RedirectHandler.swift */; };
+		22E714DC4826027F9198894D393805C7 /* ImageDownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A68BB5291F665C09BE798BB7107512 /* ImageDownloader.swift */; };
+		24E36F411044CFFB42D0BCD779E979C1 /* LineChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB6A6E80767C438A113A7A74B70F59A /* LineChartDataSet.swift */; };
+		24F3377CFBA99B1EE597E2BE92C86D7B /* Highlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD7BF4542CF04F2FEDF6EB0FD06EC41 /* Highlight.swift */; };
+		2AF9FBDFA1B756F2B6681179B0043920 /* ChartDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5929B6B91CE648CCD913AEFF96BF7186 /* ChartDataProvider.swift */; };
+		2B946A1C3FF94ADA02AFCAA7BB4185EA /* LineChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1CF287DF0F9F33B4BC186F2B7C35D93 /* LineChartData.swift */; };
+		2C71ED6F5EAE4A5F08CB7372CAD44794 /* Box.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D9CBBE4D7BA3801F6F4EBA60ADF1F0D /* Box.swift */; };
+		2D065CA8B3A06C57E65B31418B059ACA /* BarLineChartViewBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = D17CEBB3D5A25E65A5E11B275C8FAE6D /* BarLineChartViewBase.swift */; };
+		309F55FDE8523279BCA367AE9692A911 /* ChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BCFAAD8A9F034266F48E638F5F53C83 /* ChartDataSetProtocol.swift */; };
+		30BCB4B5A6A2F8B9FE24A5B25B0F34C0 /* DefaultValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FFE13C055B3E2DBCFDE0DB20091C081 /* DefaultValueFormatter.swift */; };
+		30CE9A7FF629B72DAE9F456F37461ED3 /* Stride.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDDF2E76B1CE242540A0A6A108393D8 /* Stride.swift */; };
+		316A5EF087561EBA782AA6BA079C6666 /* UIButton+Kingfisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7861264B79B62970C53510C3A926321A /* UIButton+Kingfisher.swift */; };
+		355DBBC45EB11D02E5F5338A0A9A0083 /* RadarChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEDB062B6FD51F51561F817A633B434D /* RadarChartRenderer.swift */; };
+		358DF8E0F1E17E456734FF68791278A9 /* ImageProgressive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A24F86C6B4CC42069672248923FBBF4 /* ImageProgressive.swift */; };
+		35C893A623C4659672EA8064F900380C /* BubbleChartDataEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1059DF3CC1B4FFCE0E94CFCD0E264D9 /* BubbleChartDataEntry.swift */; };
+		384C13369B7A2BDDD164D6AD4ADB3ECD /* LineChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FA4896AE027C58F50B87118FA8CF24 /* LineChartDataSetProtocol.swift */; };
+		39A1A10CAED5E36AE62FC3DEF6C27D45 /* AxisRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BEE67A2DF12DCB6DDDEE7C78E5CBDBD /* AxisRenderer.swift */; };
+		3B558A010D9A7B87D05DA69BBCE8D978 /* DataRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ACB140498EBEC1662D8F43956DCEAF9 /* DataRenderer.swift */; };
+		3B5A2C6A2724A5DD6E71073D156CF1FE /* HorizontalBarHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28B8CDB5F7DDC3E62E6A9B91046F194D /* HorizontalBarHighlighter.swift */; };
+		3BE0E4307F5559DB7904673407183368 /* ChevronUpShapeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78DA041555B7F67899F5300E4CE4231A /* ChevronUpShapeRenderer.swift */; };
+		3CF0A8404F1FE12CDDB4FF9B2DEFD8E5 /* ScatterChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F12E4ED33E3215FABA7FE7D613E0E690 /* ScatterChartView.swift */; };
+		3D3B88392F6DB6AE68FBACDF37E339F6 /* Indexed.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC2D36A169529C65E757BFDF2B135EA1 /* Indexed.swift */; };
+		41C2123C4FE7CB491CB6E915F8F2F41C /* BarHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D8FA6C412E703B4E634B8E855415DAF /* BarHighlighter.swift */; };
+		41E1AE5EE2CD472911DCE99C487AFD76 /* ExtensionHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC8B3AADF627A21A5E29207D7BC60704 /* ExtensionHelpers.swift */; };
+		439B8643E95130E333D9E8F1E3131AB9 /* ScatterChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB03A2CC11DB42BA3ED233AE3BE85090 /* ScatterChartDataSetProtocol.swift */; };
+		43EA4064DF2F95A9929636352C2AB204 /* Trim.swift in Sources */ = {isa = PBXBuildFile; fileRef = C74083AA64F1B4C152FA8D6566C30B9A /* Trim.swift */; };
+		456A03AFFEA10BFE7C6589FEE345EB42 /* KFImageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DA80EBAEAC0C9915A9F93DE3E6B3A09 /* KFImageRenderer.swift */; };
+		4654E0B04E4A0D545377B70CFA56E298 /* MinMax.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABD28CBED8A4DABDDE02AB3395452209 /* MinMax.swift */; };
+		47093CB54483F110C28D1DCE99D9D1B4 /* PieRadarHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D562CB38449026D557C24DCC9AE513 /* PieRadarHighlighter.swift */; };
+		4767D20CE0571326C85A111BDB0EB31C /* RadarHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68054706AD121D6D60F1619D53942A43 /* RadarHighlighter.swift */; };
+		490835B7CA351B444D155E6889606294 /* Kingfisher-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F03C8487BDC181C938B86493E7A2FCC4 /* Kingfisher-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		49263083275393BC28D36B591220EB17 /* RetryStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = E251D6257E1557E1E4F1FBA19CC2FF2A /* RetryStrategy.swift */; };
+		4AF75C9F10179497FB513FCD4A5410B5 /* Filter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C8C238BABE65602040C738151E1021D /* Filter.swift */; };
+		4D7801A3F7557191CCF27913BBBB7761 /* LineChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76992DFE050D812C97266145B1DC3777 /* LineChartRenderer.swift */; };
+		4D7C9C5993749B87873E06E32EBC59A6 /* ChevronDownShapeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E038E5D566CF4B10846AE522E622D50 /* ChevronDownShapeRenderer.swift */; };
+		4DABC7A57F3493872C1FB4AACB1C821B /* HorizontalBarChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3678489EE26A28296114F3508A25AE /* HorizontalBarChartView.swift */; };
+		4DE400226CC4BA45A67B7E283C17665B /* Charts-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C420FF4EE3D90770878633B80902F1FB /* Charts-dummy.m */; };
+		4DEA56AF14AD2A9E0E156790D29A68C1 /* PieChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88FC23BB7E4F369B09969A70D2C8D390 /* PieChartDataSetProtocol.swift */; };
+		4DFDCAF1106BB78B04FE56E220F0E0C9 /* DataApproximator+N.swift in Sources */ = {isa = PBXBuildFile; fileRef = B540E8540CD2F03DB01B1984FEC9A6E1 /* DataApproximator+N.swift */; };
+		4E9B3175C05E0B5F737E435F139746C5 /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1145E8A94DDE8391F3FAE545D4948D05 /* CFNetwork.framework */; };
+		4EB003A8A3C0CAB3AB7057ECB82DC22F /* Platform+Graphics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FBA63297B23237F6DEEA3E39FD03404 /* Platform+Graphics.swift */; };
+		502A60F02317BDA638A5845807339B8D /* ChartAnimationEasing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44CEC3AE769E2790D6615CCB0A837E94 /* ChartAnimationEasing.swift */; };
+		5136BB512E47F0ABDA9D8879E62CCE32 /* String+SHA256.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EC95BD721913FD2226183F6298775EE /* String+SHA256.swift */; };
+		51BFF4D8FABE47543CE52F7E52D72364 /* ImageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75348E13F3C65C0A8D3A2CCC1FCC1320 /* ImageCache.swift */; };
+		53BB69E785C5011F3AFDDAE12628C384 /* KFOptionsSetter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D3CB74EDBC6855027B8B7BB13AA7A26 /* KFOptionsSetter.swift */; };
+		560139DC1963F53E657FBD48B5EAF6FF /* AVAssetImageDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09E45012A329B42C0AC0E5CBBB54301 /* AVAssetImageDataProvider.swift */; };
+		5755BE9B45D8319F8DBB7BDC4647539F /* HasImageComponent+Kingfisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = E080AD29222E7DA4459274C4E7EEAB2A /* HasImageComponent+Kingfisher.swift */; };
+		58BC3E050D8CC5CA52A61B2D00657252 /* PieChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D497A3201D173540BCC8137FAA012CE /* PieChartData.swift */; };
+		5A59F409372934F3FA31E119B09BBA38 /* CombinedChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E204D2790B4CBA94C4AF5244521747A3 /* CombinedChartRenderer.swift */; };
+		5B63C24795A5C8CD44B49A4CC09F897B /* CombinedChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FC9535FFF63330A166F728A7BA57A0 /* CombinedChartView.swift */; };
+		5C34DB4C8EBEC88E2FB80A091EBCEEF4 /* BarChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF23838A11D2BEEEA82A7BC4621141B2 /* BarChartDataSetProtocol.swift */; };
+		5CBFBB9E30221B05945273350E39FB7D /* BarChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A884AD9BF3D7003F4B8FBBA3534022D /* BarChartView.swift */; };
+		5D4D5D9E717CD286A25A659D9B91A639 /* ImagePrefetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3842757EF065A181E378A183F933D27 /* ImagePrefetcher.swift */; };
+		5DA94261FA378A61307D58D39678A959 /* ImageModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAFE8C011F4549C5E08FF00EC2791F48 /* ImageModifier.swift */; };
+		5DCE742487AB0BCAAE487CEBEB1A79E8 /* AnimatedMoveViewJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BF3AE5BB1A8F8E3C2AD55D33AA64F56 /* AnimatedMoveViewJob.swift */; };
+		5E5717B9C5ADA13DB7D38909C7D84CA1 /* CombinedChartDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B48AA5A507922744CE3D94070A39A83 /* CombinedChartDataProvider.swift */; };
+		5E65E5BF61DAAD2A8FF7ABE5E5D5835F /* LineRadarChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82C91E0B2142AB1D686A6919D39835AF /* LineRadarChartDataSetProtocol.swift */; };
+		5FEAF1E2A5D375E62E65FFA5805E0C6C /* PieRadarChartViewBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70EF49FE6D7063B52AF462EA451EB36A /* PieRadarChartViewBase.swift */; };
+		5FFE7C33D2E1B8F10291AC81EDC3102E /* ChartBaseDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 453DAFC98205B0850C9E39A8032863D0 /* ChartBaseDataSet.swift */; };
+		612EF60A012BA1188E98F8FBE53E7AFD /* Placeholder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B40A5CBF2F3D858D0D3147646B001B2 /* Placeholder.swift */; };
+		6137AEB82F4180966B18E86D7E4DD91A /* CPListItem+Kingfisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50FBFAF2E803BE296FC1CE0A3DEE8D7D /* CPListItem+Kingfisher.swift */; };
+		63D88B53093607F0D6020B1C159BAB05 /* MoveViewJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD53EAFA0BD80D094AA4292BBE3C641D /* MoveViewJob.swift */; };
+		64968BECFEF48C81F05483D28B367C9B /* ScatterChartDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF444700142296BB136C920E398E83BD /* ScatterChartDataProvider.swift */; };
+		65899727A0DD8207BC23175051172BCA /* Joined.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8232945EC4EE36098AF967A1BA4A812B /* Joined.swift */; };
+		666AD264353A29C4B2391BB6A4073F68 /* BarChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91455CCD5428F22C488A351D8E9994DB /* BarChartDataSet.swift */; };
+		668A625A6EF1024AB528E69C3F0582E5 /* CandleChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1F36DDBDAA682E8976F30508924A675 /* CandleChartDataSetProtocol.swift */; };
+		66E0C0A0CA4FB0E15A6BF868A91EC2A7 /* Platform+Touch Handling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 872CBFB9F4183C111672FC8BE206624A /* Platform+Touch Handling.swift */; };
+		6725B315DB953157A7C3A40743F97846 /* GIFAnimatedImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4653BFEC692F4D92722684BDF00A8982 /* GIFAnimatedImage.swift */; };
+		674F5DECF52CF4814EDDA4D0F36FFF9D /* Cycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0890B1A584CBE1B99A6420E3A2F8E7E3 /* Cycle.swift */; };
+		67EBB70EB1E70C621F142A5CF286B71A /* RadarChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42E2D9C6B43ED479E050F2F7C8B4A716 /* RadarChartData.swift */; };
+		68FD4892AA4BD74DFEC09F09D692A54C /* KingfisherManager+LivePhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60ACD075C6ECBDF98FAA8DEA64AD082F /* KingfisherManager+LivePhoto.swift */; };
+		694C691468616373C6AB8F5EADB7429A /* ShapeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0D49E80A513BF80E8192A809575EF5B /* ShapeRenderer.swift */; };
+		6CC967C8EC85BFEFE03FB4438E156FA7 /* ChartLimitLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B715CB6E721D5098231A5FE7F6EAC418 /* ChartLimitLine.swift */; };
+		6CDACE8F34573E0E5941AC734B42CAD7 /* MarkerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBB2C98CB6531E75CEDBEB56A367A27 /* MarkerView.swift */; };
+		6E6D19473525185A278FD593E78775F7 /* BarLineScatterCandleBubbleRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA85BAA45A149E70F795680751E1A147 /* BarLineScatterCandleBubbleRenderer.swift */; };
+		72B29E6952299AE86611C454D9BF18F3 /* ValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44270E8CE66C07DA771E3BA103CC04F9 /* ValueFormatter.swift */; };
+		7311D99BAE5580FE607B0D63C5D4C61A /* BubbleChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46624D75AA275094DA6369507F4D7B3E /* BubbleChartDataSet.swift */; };
+		7412A835F7CB202344ABD5FC9B11040C /* AdjacentPairs.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB5DB18D740DC95D4C891BEF307B8535 /* AdjacentPairs.swift */; };
+		748CEF6AD989D2D1C93C95F942EF36EB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7A3BFAF850432D08D1C6D10D5BA02F14 /* Foundation.framework */; };
+		75934F32E2CDBC7656070BF73476091B /* AnimatedViewPortJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFF90DCA8B3A299DBB09EEAF22F783AA /* AnimatedViewPortJob.swift */; };
+		7766B7C92044B6FF250CFBBCF03C703F /* Kingfisher-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B350623E174CCC5DF34C4DF7F9A6EC77 /* Kingfisher-dummy.m */; };
+		794B520E3DA0BBBFF2D2EE3A03C58C58 /* KingfisherError.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8F559F3992212BD53690C964D59FA80 /* KingfisherError.swift */; };
+		79C6E1640F2C232461B79FABE3F21E24 /* FillFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB177FAE868D10779720FAF17570AB55 /* FillFormatter.swift */; };
+		79D098AB5D3E268881BF2647B7EC035F /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E7204BFC93DA17A4AA598F0D4A4E441 /* NetworkMonitor.swift */; };
+		7A991FFEE8E2A3FA80F0F95632F1B79F /* CallbackQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DBD634F645096B1F7C872ADEF5AE043 /* CallbackQueue.swift */; };
+		7C169D30C12155470871A0070F6DF063 /* EitherSequence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761A5AC3C00B280B0CDA02451CBCD54F /* EitherSequence.swift */; };
+		7ED7D12787CA2796F17108381B5C64DD /* YAxisRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39E09C6DF5175B41A8187D5E58CD37D8 /* YAxisRenderer.swift */; };
+		7ED9AC3CA2053BF216302BAB833288A0 /* LineRadarRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50E612674597493DCD38412C6023545A /* LineRadarRenderer.swift */; };
+		80DB5AAFEEEF5DEBF104BE8AB86F94BD /* ImageDrawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EA430E0FCC74A05580190F7CA6186EB /* ImageDrawing.swift */; };
+		82D4FC8722626BA1083D220CEE6384EF /* Rotate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91CD374BBDE9146F817A02DFAA5A550B /* Rotate.swift */; };
+		8375F0ADD3828E70B9EF854235323EA5 /* ChartUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1982D441910C57C3A138939A7365F85D /* ChartUtils.swift */; };
+		84824555742F29710A97AF4E73F7F5BD /* DefaultFillFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E7052012ECF4074BA44784B148C735 /* DefaultFillFormatter.swift */; };
+		855640112E91D5A6B7CAE0012E70A39C /* KFAnimatedImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C924E1E12BADE7A3D1C3155B8F8C670 /* KFAnimatedImage.swift */; };
+		858BA36E4A8C07FDEF320398C5DB7576 /* LineChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97980662D06720A1CA06BD03F752F578 /* LineChartView.swift */; };
+		86BF9AFE9203F86F2170A4D87BD9F678 /* ChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3B008F13153F18F347A36767CBCC386 /* ChartData.swift */; };
+		8810ADDA56B49D7C3BAAB3E0F27C8DD5 /* SizeExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2238B7322C0F8D336569C91C8E1CEC96 /* SizeExtensions.swift */; };
+		8A24C33144B8294EB2B7C0B31760FF00 /* BubbleChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6C62DA78D6A1B2EDC1F6F59BFC3EAA1 /* BubbleChartData.swift */; };
+		8A5C7885D6D75AA12C5548E9A14BA28E /* Documentation.docc in Sources */ = {isa = PBXBuildFile; fileRef = 0D8B90C770FE22513EBFFB1B56554196 /* Documentation.docc */; };
+		8A68316B086901D0394B7FDD31A05F5C /* Platform+Color.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3FADE8BB3633C9DB2BE4725F825502D /* Platform+Color.swift */; };
+		8B00DE7904ED3D396A32C3EB1510F899 /* CandleChartDataEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47C2966CFC502C025328B3AC6CB6FA1C /* CandleChartDataEntry.swift */; };
+		8C02467C8CB3B0B8B22F226F526955FE /* BubbleChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E8CE1C74817F67026422ABAAA11455 /* BubbleChartDataSetProtocol.swift */; };
+		8D3DDDA4A820F158265F426EDD3CE920 /* PhotosPickerItemImageDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC14DC91934D49E795307D92B76CA057 /* PhotosPickerItemImageDataProvider.swift */; };
+		8DA688F2B52C3E7F3CD14D2EEEFE598B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7A3BFAF850432D08D1C6D10D5BA02F14 /* Foundation.framework */; };
+		8E2758C3812DEB316330BB5442F17A75 /* CrossShapeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00EB6C0E19F2B4081DA1F523EEA8F8D /* CrossShapeRenderer.swift */; };
+		8E6F3850F5437A298C6B7804C5649F8C /* CombinedChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = F266C460B05E0D924B0191C62B63B76C /* CombinedChartData.swift */; };
+		8EDEAAF0DC533CE17542660ECA5A1066 /* BarLineScatterCandleBubbleChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8306F8EABB782E78D228D7B3912534 /* BarLineScatterCandleBubbleChartData.swift */; };
+		9320BAED32F5BCCC7E73AEBCE7EFF12E /* Chain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C92A860DE9836C7F68CB5F50555743 /* Chain.swift */; };
+		9346183E25AD540097863060063B003D /* KingfisherManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2F0030862A7BE361E8798202C71A493 /* KingfisherManager.swift */; };
+		93652DC7FAF224AA8B88DE936CBD4CDD /* RadarChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E5A5EDA35526CF35571F505948A69AF /* RadarChartView.swift */; };
+		9367ED01C5412C9292D1828A0CDBF0AB /* Source.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BA074AB78BA90BF177567529CECE441 /* Source.swift */; };
+		938C9FB07D764C159182A3D73F88E573 /* Pods-LightAid-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 338DF816A3466628AC35B0C8ADAFCC51 /* Pods-LightAid-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		94B20BC98857F82BED3407F9946CE556 /* SessionDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B968D8A21343535EC2FB382831E8E6D0 /* SessionDelegate.swift */; };
+		965E4BCB662E1A14C0DD445663AEBEAF /* Platform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96A76C904DF8F0AE7FC752C166425D8B /* Platform.swift */; };
+		99C9850217ECFA9CA0BC427E35D00C54 /* LivePhotoSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B9BE584FA448DB9AA40735496EAC5AB /* LivePhotoSource.swift */; };
+		9A5764AF907D21C58AFD8C7F5A06D682 /* ViewPortHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373B5E25765E67F6ED957C893936E1D6 /* ViewPortHandler.swift */; };
+		9BD056A9DF27F978E8C9A59040F3F74F /* Unique.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0FFCF7A07F6C6372666234A1DFEEC8 /* Unique.swift */; };
+		9C6A4F68C490B40A831C7148D767255D /* PieChartDataEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1AF4B06508FC406C6FEC7345D747F7F /* PieChartDataEntry.swift */; };
+		9C8E807BF910E4E1C1BC00D9C18EC75A /* MarkerImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F6466B2E5668CE405DAD173FB85F2FF /* MarkerImage.swift */; };
+		9CC0094DB206CA8E1C8F70D6564C25CF /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0835F411AD796930557E6D6FD2D393A6 /* Accelerate.framework */; };
+		A02D7D35E53A452D4CB2C2F43A3BA698 /* CandleChartDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 355D01EA4550BB145A9D9189A78F0383 /* CandleChartDataProvider.swift */; };
+		A0C5B87B74E5FA5BD5BA610D9EDE6A74 /* XAxis.swift in Sources */ = {isa = PBXBuildFile; fileRef = E659D8247B04787E509E81AF75D1915C /* XAxis.swift */; };
+		A6619051764EA0F8388EBC7190972822 /* FlattenCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBA203470CED797987F66274ED106280 /* FlattenCollection.swift */; };
+		A66E61DC93412700DCA074CE75CAD4A1 /* ImageProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E79F305EFB1D74A66D84E5D7CD9956 /* ImageProcessor.swift */; };
+		A683AC95820FC7528AB8366317014D92 /* XAxisRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 416F5E777FECAFD8D4C121D7F299F6C5 /* XAxisRenderer.swift */; };
+		A744028299BFD7933AC4DACE65517875 /* Platform+Gestures.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2D3B90A4EC917FAF1A6E8902B566EC5 /* Platform+Gestures.swift */; };
+		A7FC6B568A74F62C4D2D89B687E777D1 /* ImageDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 691B5EB992125880ABE3B7F2E7957BB2 /* ImageDataProvider.swift */; };
+		A89A4547BF2E8ACB1B5655E75D12233B /* RadarChartDataEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE13B579A73F927BE08245EDDBDCFA85 /* RadarChartDataEntry.swift */; };
+		A8FB98AE9694F7035FBE9548146CEF0A /* NetworkMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E1EB86954B227E13DAEF987B54F75B /* NetworkMetrics.swift */; };
+		A92C342FE495810FB7BD7F2661F1D19F /* Transformer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C527DED7A9B0753359706D5027C842BD /* Transformer.swift */; };
+		A9F651F57AEC1781F29D9202C1B7F9E9 /* BarChartDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0788280923639BD897A499AEDED2C105 /* BarChartDataProvider.swift */; };
+		AA0840D2AF521C774EB66CE88012FBC7 /* FirstNonNil.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD8EE76C6BF654177F81296C52CE557C /* FirstNonNil.swift */; };
+		AA986A85530FF57D5091E874DF2E30E5 /* ImageFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3355C9C211BBE2F7E23CC134E1FE6845 /* ImageFormat.swift */; };
+		AAD0162AA54F455B75819511B196750C /* Charts-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3FF7C6CF55AAF9C25527D6EDEB1448F6 /* Charts-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AAEB023BFC788DCD399410C6EAFA7D55 /* Reductions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62B60B7D4416BC565A660C1AFD4EF37D /* Reductions.swift */; };
+		AAF322DAFB1A3755F5F981C8E1A9214E /* LineRadarChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5388DB72565F1A6484CBD57E9543490D /* LineRadarChartDataSet.swift */; };
+		ABC403EF9358580358F09F5FC001FFE4 /* RadarChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = F642489E9401B617E4D8A35EABC9D21F /* RadarChartDataSetProtocol.swift */; };
+		ABE5FA0848FCC8C56E743C2068A828B1 /* YAxis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 910BE9B6FFEDC459F3657A6FFDA52E14 /* YAxis.swift */; };
+		ACD84BB00BCB65DBE0BA1F7C6D7041FA /* DataApproximator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63DE9BB8E9BD568D94FE33A29651539D /* DataApproximator.swift */; };
+		AE53233C2A67F27070D1148022969D83 /* CacheSerializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 678E76004ECFAE8880AE2996EA4C9767 /* CacheSerializer.swift */; };
+		AE81136306BB27BE0771CD7F19F47506 /* Split.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B4E2165DB7577597766C6211CD29C0B /* Split.swift */; };
+		B0FB1DA56070848142745E03C6D650C1 /* ChartHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B595052976AE75B63BFCBE3F192877A7 /* ChartHighlighter.swift */; };
+		B12EB42A136DC66FAEAB5DE87D28BF92 /* LineScatterCandleRadarChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70F04B0780D63896911291E37E6E5E15 /* LineScatterCandleRadarChartDataSet.swift */; };
+		B1DDD58F84A9959C619588D84DD68235 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7A3BFAF850432D08D1C6D10D5BA02F14 /* Foundation.framework */; };
+		B2947CD40C933580EE7F7DFEEDBC9D48 /* CandleChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FC1F4BBD51218831C8616F25666A8A /* CandleChartDataSet.swift */; };
+		B2D7962C6E73DE88CB1EB7E01B7EA5CC /* AxisBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7F67D84797E002C6C05FE0EA814100 /* AxisBase.swift */; };
+		B34E117917C61A39427BE5EF4AB6203D /* BubbleChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A28A41C0BE854EFCDD16C79D1530B260 /* BubbleChartRenderer.swift */; };
+		B387F2AA0E17C4F77DF8A6371F5878A5 /* ImageBinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBEFB429189698E7962432971F946264 /* ImageBinder.swift */; };
+		B49C86FFFA1E820617B514997075116B /* YAxisRendererRadarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B4AB1858D897A680C04596F1F8F68A9 /* YAxisRendererRadarChart.swift */; };
+		B4D8B6469165B67A1558192A8660EBB3 /* XAxisRendererHorizontalBarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E71C598F13C724EF3718AE94A32317 /* XAxisRendererHorizontalBarChart.swift */; };
+		B5952276ACF56865A80A55084DB83988 /* CombinedHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF5E0A0A7FB2ADB3BA99DD9E896C0DEE /* CombinedHighlighter.swift */; };
+		B676E7BCA32ABC5513B9685137DFFB94 /* HorizontalBarChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79D9F2189D1F2A2C723F9A4D627B53F8 /* HorizontalBarChartRenderer.swift */; };
+		B67B9141E6A20BACEF4FD7F49EBA9A11 /* BarLineScatterCandleBubbleChartDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449F786EEF9AB64D605BAA663628453C /* BarLineScatterCandleBubbleChartDataProvider.swift */; };
+		B75096C0FA2FE8B5D9EDC1CA3EA3929D /* SquareShapeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3D350801D11DE91E36FB7DCEE88CF97 /* SquareShapeRenderer.swift */; };
+		B80B83FB25762D8C96B39921CB6C1461 /* DefaultAxisValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45180B0584741C2CE6F9DCCE2293DCB8 /* DefaultAxisValueFormatter.swift */; };
+		BA5A9A2C0BF2314E56A6358FA19134CF /* PieChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06476AA09023A7822F47D4FE0FDDD8F0 /* PieChartView.swift */; };
+		BB025EACDCFCCC6A9E844C8A1F7BEA12 /* Windows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24D1013C4D8F6C44279E85DFC7B49ADE /* Windows.swift */; };
+		BB8E78763A22202685F7CE32562AF5C1 /* AnimatedImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA33C45F364CFDA78E7721CB16CB9F7B /* AnimatedImageView.swift */; };
+		BC3907184E19181D806915F8B778CE47 /* ImageDownloader+LivePhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD9D2751AB630EE0E294450EA965C8A /* ImageDownloader+LivePhoto.swift */; };
+		BCEB27754A0A7994FA44E2B816324133 /* PHPickerResultImageDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682B2C701D956553C79E2CD8FA9EB86C /* PHPickerResultImageDataProvider.swift */; };
+		BE5FEDE9930761C163620A9FE2150A60 /* Chunked.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CC304F4AE74C71464FB18BCF03073FC /* Chunked.swift */; };
+		C1F0BF3758578210C9A3BDA0C562D0E2 /* Compacted.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE77CA26C3A9C5CE94A6C89C14952EE /* Compacted.swift */; };
+		C223A81DFDBA1B0C33D97727C98D4E8E /* Intersperse.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFE1000769AD48D75F30AD58583E7AAE /* Intersperse.swift */; };
+		C6E1A2A44131116E177DDC449F789F17 /* Legend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B1E281F28001DFB992484AF0AC162F7 /* Legend.swift */; };
+		CB427A57798BFE8ED0EB28B494BDD40B /* ChartDataEntryBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FE65B9F8671992825FD2F65A94CF61F /* ChartDataEntryBase.swift */; };
+		CB8B527449A10E4E29A050D1F864EF24 /* ScatterChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C949DD94D6078AFF40946804A03D7C /* ScatterChartDataSet.swift */; };
+		CD139B8178FFB7000F4D15211BEB3B57 /* ViewPortJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D3F00E62EF0DB59CEDA59E48BCAFB1 /* ViewPortJob.swift */; };
+		CDBC92DDBB254C7C2A39D860F35EB7B0 /* CandleStickChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67AE1B25EDD0AD36FE30E770D54C6E43 /* CandleStickChartRenderer.swift */; };
+		CF3A42168BFB46D951C6EEFC1C4F81AD /* Renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FCA2C1A2471B3133BFF19C389618E37 /* Renderer.swift */; };
+		D1ADFA92CAD248A94806399F517137A9 /* ScatterChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9C0CF0C81A524A5B512C475E001647B /* ScatterChartRenderer.swift */; };
+		D228176F3202940A6D181B3C667D7CEA /* KF.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33FA477D15050A4817453421A57682AB /* KF.swift */; };
+		D2D1BDEEB3A9EFCDAF5C380A58B6F73D /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 012C7961A053E703B2E2D2186D8B4576 /* Storage.swift */; };
+		D2E6DA2BCC2DA104BFB99ACB507F4DF0 /* MemoryStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B6A129D1F2A0F683883380FA25055C /* MemoryStorage.swift */; };
+		D3F5CD9586A15E086814038A01B9BB64 /* BarLineScatterCandleBubbleChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E0C39761B4404D54324B130327C39A4 /* BarLineScatterCandleBubbleChartDataSetProtocol.swift */; };
+		D4E31E99ED21D2830A2BDB4F01BA0DD4 /* CircleShapeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F53B471C0B8EFA70A924C5ECAF8F582 /* CircleShapeRenderer.swift */; };
+		D712A499C998B4676028D5718903D97E /* Partition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 267B67A462C8AD661320F2DC651A812C /* Partition.swift */; };
+		D80419EBBBB8C1187D5470C4132E79A1 /* BubbleChartDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10501E880F989A14DCD05649FF1DD7E0 /* BubbleChartDataProvider.swift */; };
+		D86169B4F4A211D13779797579B0AAB0 /* ScatterChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C946C07430DF64AA7CF1CBAC7ADB78 /* ScatterChartData.swift */; };
+		D8CDCDC6E9E61BF2D83243DBE42F75A8 /* XAxisRendererRadarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = A552BFE6E1557D74C2B171D67BBB89FF /* XAxisRendererRadarChart.swift */; };
+		D9310492C0F83F4B46625CA0E3EA58CC /* LineScatterCandleRadarChartDataSetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E443F502B77D802DACCF05A98FB0863 /* LineScatterCandleRadarChartDataSetProtocol.swift */; };
+		DA3BA6DEA953E8BB7337464772021E12 /* ChartDataEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99A4B624C35628A128CC74BC636B00A5 /* ChartDataEntry.swift */; };
+		DD2344084F86082661E707A9FD69828F /* DisplayLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35E36AD2D07A421179DFEB763F92A2AF /* DisplayLink.swift */; };
+		DD373D2B6AADBABC21DBF8A027C81CB1 /* KFImageOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 311EDA409D5B3D437217E42267F73AFB /* KFImageOptions.swift */; };
+		DD43DAEFAF5DE69257094C208D01451C /* Suffix.swift in Sources */ = {isa = PBXBuildFile; fileRef = A835201236D429450B23147784FDE1E8 /* Suffix.swift */; };
+		DDA8FEC7DD42C49ED50D937AEC9A6517 /* ChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 245C1259007D7AD1D13FA27132D1B4C6 /* ChartDataSet.swift */; };
+		DDBF51A59ADD2E4CD668E66017DCC296 /* LineChartDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE83ACF682C0BF21EB45DF8EEB0CD824 /* LineChartDataProvider.swift */; };
+		DFD78FCA18371FABB44164BD678E8493 /* NSTextAttachment+Kingfisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BAB680D71F1059021B6BFBC07E38B2E /* NSTextAttachment+Kingfisher.swift */; };
+		E02570B2CD310EF491F9444CF8820986 /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = D977102A1019BABBE6D9F65883354DCB /* Product.swift */; };
+		E0FE7426E5BA3021D9ECD3E36AF41448 /* LegendEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80D4049645F8F39F16A11FDEF2540941 /* LegendEntry.swift */; };
+		E193644F1513BBFB3E9FFF9F5BCF6BAD /* Runtime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26FC3ADDE9CA98527E08AAA4918F0066 /* Runtime.swift */; };
+		E1B74EE3ABD4D37B85BFC920396209E7 /* LegendRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50B488F263179FC161186B14A47AB19 /* LegendRenderer.swift */; };
+		E2A76255653AAF28EEEE880BC3386EDD /* ImageTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFCA76345624DBA57864ADD0854C71A4 /* ImageTransition.swift */; };
+		E6D9B5C3C6FDA9C3E0F5F73A8EA973CE /* Sequence+KeyPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB8417C57CCC882149C60F0B88F56481 /* Sequence+KeyPath.swift */; };
+		E7C86A1023499AC085DA55ED888997BD /* ChartViewBase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3458D05B62D9CAEA303FCCC999AE7943 /* ChartViewBase.swift */; };
+		E8284622441E919A18D891A50F397100 /* BarChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9934F0609CEB78433B5B2259896839FF /* BarChartRenderer.swift */; };
+		E88D85E8EC30AFD3CB12105953F8050B /* KFImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C306665375C567005C62A7B14EA61EDB /* KFImage.swift */; };
+		E9311E1F1CF20C5557FB5044EAF04BBB /* Highlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C9912DF950A765E90AC6E5EDD9EEB1 /* Highlighter.swift */; };
+		E9E9D63D89BEB36DDDD4820C4CD48B20 /* DiskStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A42697F0CED52B1F54C6BF2FA215F3D9 /* DiskStorage.swift */; };
+		EA5625CAED68BA9D9EC0B175A638175A /* AxisValueFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6408B472E328F3DE7E35A7D46818D823 /* AxisValueFormatter.swift */; };
+		EDF1CD5A6D8C48F6713A497C980849FE /* NSButton+Kingfisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC4E05CBB27F7D78570ED9858A8B9BB /* NSButton+Kingfisher.swift */; };
+		EDF7C156C6A5FF2EB35AAAAAC349EBF2 /* ZoomViewJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D24EC0544B2F16C8F56208553E54C74 /* ZoomViewJob.swift */; };
+		EFBED27CD8B7EFD0D60670DEDC808EE4 /* KFImageProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A87722D61AB1EBDA9DA6F8D702563BA /* KFImageProtocol.swift */; };
+		F1CE5A40D97E504974102BE58E9F8766 /* Combinations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0803D30EBD9526ECC6D13086038DC2C5 /* Combinations.swift */; };
+		F27C80EA69AE2186CDCA764F13ECC72F /* CandleStickChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC936D7224839D45FDA4AAAAD54E4748 /* CandleStickChartView.swift */; };
+		F34785AA5312432BF5F8D5C28FB7A9EA /* PieChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAA30B71F7D4AEB1BBC3FBAC96C5008 /* PieChartDataSet.swift */; };
+		F428D1D6B8D2BB28F55972F977A136D1 /* Description.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5486AE59198388B589F47C00081863D9 /* Description.swift */; };
+		F4C3520BD924C0579B172C810155F4ED /* Range.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31B6B46BF2CD520528832AF1CE72B138 /* Range.swift */; };
+		F5BD70A47B89A45BC1906A6279DE639F /* Image.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEF53CD1CD04AA5427D2B6D35D21941F /* Image.swift */; };
+		F60E4DD28F514BC98A9327ED64975743 /* PieChartRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F6194C21A1E27539A3D17515D38AFD5 /* PieChartRenderer.swift */; };
+		F6386B82A265B52EDC0F198F7E716476 /* BubbleChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51D707E3A87B487EC40FD7BBC45529CD /* BubbleChartView.swift */; };
+		F6B745B8BC7DD86AA254AF21F67CD824 /* ChartColorTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA8C7A2E06C867DADF15100BF2B823FB /* ChartColorTemplates.swift */; };
+		F78361ED0D98E43187312900A20DC7F7 /* BarChartDataEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7CA0CC978BD8CBD3D028D63E1F4F6AA /* BarChartDataEntry.swift */; };
+		F8D702EB2EDF7FEB9779825AC7AA997F /* Platform+Accessibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D62442656139CDCF91F1B6A64456810 /* Platform+Accessibility.swift */; };
+		F99FE5D38298BE46B387BB497D573656 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D313968439C964F9D3A0FD9CD3A4A82B /* PrivacyInfo.xcprivacy */; };
+		FC916AF281E83677B7C38EF2F3AD005D /* SessionDataTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 924347F9AFFFD894969CEA34643E802F /* SessionDataTask.swift */; };
+		FCA0A7D361BE4EB382CAB21710269C6D /* YAxisRendererHorizontalBarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52A3101816B1DB96A448F5A1654E3489 /* YAxisRendererHorizontalBarChart.swift */; };
+		FE07C6DA48B6B24B2A46A147B6BC8596 /* BarChartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A22A385CA5092D44ED0D6756EE4E0A /* BarChartData.swift */; };
+		FF01A3BBE72818A07EF1D8976A14DE44 /* RadarChartDataSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0B428F30D11DFA727FDCDFE940E1E38 /* RadarChartDataSet.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		07D2F57CAA3F236370966697E1DA13A0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2C511EE63C6E7D5843B971D1E441119E;
+			remoteInfo = SwiftAlgorithms;
+		};
+		3C03C057195B4C6260364863B21A02DD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BF03B0B2B8B052092CB5F90CC5FB3757;
+			remoteInfo = Charts;
+		};
+		8ABF41644D1B4D538BB5BCEB700AED17 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2C511EE63C6E7D5843B971D1E441119E;
+			remoteInfo = SwiftAlgorithms;
+		};
+		B555A82CB852F3D4A0DCADE3A9EAF609 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9828BBC09E9FB1238624113D7456E59E;
+			remoteInfo = "Kingfisher-Kingfisher";
+		};
+		C6D97358BFB532793BA7831B5E210DBC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E8022D22FAA6690B5E1C379C1BCE1491;
+			remoteInfo = Kingfisher;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E71C598F13C724EF3718AE94A32317 /* XAxisRendererHorizontalBarChart.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = XAxisRendererHorizontalBarChart.swift; path = Source/Charts/Renderers/XAxisRendererHorizontalBarChart.swift; sourceTree = "<group>"; };
+		012C7961A053E703B2E2D2186D8B4576 /* Storage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Storage.swift; path = Sources/Cache/Storage.swift; sourceTree = "<group>"; };
+		045F9792675651E47A000AEA5A22CAB2 /* Pods-LightAid-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-LightAid-acknowledgements.plist"; sourceTree = "<group>"; };
+		04B553E6E3ED9B0AC880E1CB14AD6E35 /* Pods-LightAid.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-LightAid.debug.xcconfig"; sourceTree = "<group>"; };
+		04C949DD94D6078AFF40946804A03D7C /* ScatterChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScatterChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/ScatterChartDataSet.swift; sourceTree = "<group>"; };
+		06476AA09023A7822F47D4FE0FDDD8F0 /* PieChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieChartView.swift; path = Source/Charts/Charts/PieChartView.swift; sourceTree = "<group>"; };
+		0788280923639BD897A499AEDED2C105 /* BarChartDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarChartDataProvider.swift; path = Source/Charts/Interfaces/BarChartDataProvider.swift; sourceTree = "<group>"; };
+		0803D30EBD9526ECC6D13086038DC2C5 /* Combinations.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Combinations.swift; path = Sources/Algorithms/Combinations.swift; sourceTree = "<group>"; };
+		0835F411AD796930557E6D6FD2D393A6 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Accelerate.framework; sourceTree = DEVELOPER_DIR; };
+		0890B1A584CBE1B99A6420E3A2F8E7E3 /* Cycle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Cycle.swift; path = Sources/Algorithms/Cycle.swift; sourceTree = "<group>"; };
+		08E20A9E4ED56218AD12DE7711DD5E96 /* Pods-LightAid.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-LightAid.modulemap"; sourceTree = "<group>"; };
+		0A4C53E8D4959B2DD73C3E3951BB0313 /* Kingfisher.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Kingfisher.debug.xcconfig; sourceTree = "<group>"; };
+		0B1E281F28001DFB992484AF0AC162F7 /* Legend.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Legend.swift; path = Source/Charts/Components/Legend.swift; sourceTree = "<group>"; };
+		0D8B90C770FE22513EBFFB1B56554196 /* Documentation.docc */ = {isa = PBXFileReference; includeInIndex = 1; name = Documentation.docc; path = Sources/Documentation.docc; sourceTree = "<group>"; };
+		0E443F502B77D802DACCF05A98FB0863 /* LineScatterCandleRadarChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineScatterCandleRadarChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/LineScatterCandleRadarChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		0E9D03A43D10A0FDA7EE328617DF1159 /* Delegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Delegate.swift; path = Sources/Utility/Delegate.swift; sourceTree = "<group>"; };
+		0F6466B2E5668CE405DAD173FB85F2FF /* MarkerImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MarkerImage.swift; path = Source/Charts/Components/MarkerImage.swift; sourceTree = "<group>"; };
+		10501E880F989A14DCD05649FF1DD7E0 /* BubbleChartDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BubbleChartDataProvider.swift; path = Source/Charts/Interfaces/BubbleChartDataProvider.swift; sourceTree = "<group>"; };
+		1145E8A94DDE8391F3FAE545D4948D05 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/CFNetwork.framework; sourceTree = DEVELOPER_DIR; };
+		13B6A129D1F2A0F683883380FA25055C /* MemoryStorage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MemoryStorage.swift; path = Sources/Cache/MemoryStorage.swift; sourceTree = "<group>"; };
+		1982D441910C57C3A138939A7365F85D /* ChartUtils.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartUtils.swift; path = Source/Charts/Utils/ChartUtils.swift; sourceTree = "<group>"; };
+		19AD9E7DC77007B9C8A52F5EE314E8FA /* CandleChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CandleChartData.swift; path = Source/Charts/Data/Implementations/Standard/CandleChartData.swift; sourceTree = "<group>"; };
+		1A87722D61AB1EBDA9DA6F8D702563BA /* KFImageProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KFImageProtocol.swift; path = Sources/SwiftUI/KFImageProtocol.swift; sourceTree = "<group>"; };
+		1A8FE3F9689FA715D7A74B428006E517 /* IndexAxisValueFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IndexAxisValueFormatter.swift; path = Source/Charts/Formatters/IndexAxisValueFormatter.swift; sourceTree = "<group>"; };
+		1CC304F4AE74C71464FB18BCF03073FC /* Chunked.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Chunked.swift; path = Sources/Algorithms/Chunked.swift; sourceTree = "<group>"; };
+		1D62442656139CDCF91F1B6A64456810 /* Platform+Accessibility.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Platform+Accessibility.swift"; path = "Source/Charts/Utils/Platform+Accessibility.swift"; sourceTree = "<group>"; };
+		1DA80EBAEAC0C9915A9F93DE3E6B3A09 /* KFImageRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KFImageRenderer.swift; path = Sources/SwiftUI/KFImageRenderer.swift; sourceTree = "<group>"; };
+		1EC95BD721913FD2226183F6298775EE /* String+SHA256.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "String+SHA256.swift"; path = "Sources/Utility/String+SHA256.swift"; sourceTree = "<group>"; };
+		1F53B471C0B8EFA70A924C5ECAF8F582 /* CircleShapeRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CircleShapeRenderer.swift; path = Source/Charts/Renderers/Scatter/CircleShapeRenderer.swift; sourceTree = "<group>"; };
+		2238B7322C0F8D336569C91C8E1CEC96 /* SizeExtensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SizeExtensions.swift; path = Sources/Utility/SizeExtensions.swift; sourceTree = "<group>"; };
+		224A4096548BAB21A890A12B5F59B831 /* ComponentBase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ComponentBase.swift; path = Source/Charts/Components/ComponentBase.swift; sourceTree = "<group>"; };
+		245C1259007D7AD1D13FA27132D1B4C6 /* ChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/ChartDataSet.swift; sourceTree = "<group>"; };
+		24D1013C4D8F6C44279E85DFC7B49ADE /* Windows.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Windows.swift; path = Sources/Algorithms/Windows.swift; sourceTree = "<group>"; };
+		267B67A462C8AD661320F2DC651A812C /* Partition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Partition.swift; path = Sources/Algorithms/Partition.swift; sourceTree = "<group>"; };
+		26B3E052F1183B51D54448B2DEEFC472 /* Kingfisher.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Kingfisher.modulemap; sourceTree = "<group>"; };
+		26FC3ADDE9CA98527E08AAA4918F0066 /* Runtime.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Runtime.swift; path = Sources/Utility/Runtime.swift; sourceTree = "<group>"; };
+		28B8CDB5F7DDC3E62E6A9B91046F194D /* HorizontalBarHighlighter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HorizontalBarHighlighter.swift; path = Source/Charts/Highlight/HorizontalBarHighlighter.swift; sourceTree = "<group>"; };
+		2A24F86C6B4CC42069672248923FBBF4 /* ImageProgressive.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageProgressive.swift; path = Sources/Image/ImageProgressive.swift; sourceTree = "<group>"; };
+		2B4E2165DB7577597766C6211CD29C0B /* Split.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Split.swift; path = Sources/Algorithms/Split.swift; sourceTree = "<group>"; };
+		2BAB680D71F1059021B6BFBC07E38B2E /* NSTextAttachment+Kingfisher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "NSTextAttachment+Kingfisher.swift"; path = "Sources/Extensions/NSTextAttachment+Kingfisher.swift"; sourceTree = "<group>"; };
+		2C924E1E12BADE7A3D1C3155B8F8C670 /* KFAnimatedImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KFAnimatedImage.swift; path = Sources/SwiftUI/KFAnimatedImage.swift; sourceTree = "<group>"; };
+		2DF0715486F5DFAD02AC7C40BD722C43 /* SwiftAlgorithms-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SwiftAlgorithms-umbrella.h"; sourceTree = "<group>"; };
+		2E5A5EDA35526CF35571F505948A69AF /* RadarChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RadarChartView.swift; path = Source/Charts/Charts/RadarChartView.swift; sourceTree = "<group>"; };
+		2FBA63297B23237F6DEEA3E39FD03404 /* Platform+Graphics.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Platform+Graphics.swift"; path = "Source/Charts/Utils/Platform+Graphics.swift"; sourceTree = "<group>"; };
+		311EDA409D5B3D437217E42267F73AFB /* KFImageOptions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KFImageOptions.swift; path = Sources/SwiftUI/KFImageOptions.swift; sourceTree = "<group>"; };
+		31B6B46BF2CD520528832AF1CE72B138 /* Range.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Range.swift; path = Source/Charts/Highlight/Range.swift; sourceTree = "<group>"; };
+		3355C9C211BBE2F7E23CC134E1FE6845 /* ImageFormat.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageFormat.swift; path = Sources/Image/ImageFormat.swift; sourceTree = "<group>"; };
+		338DF816A3466628AC35B0C8ADAFCC51 /* Pods-LightAid-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-LightAid-umbrella.h"; sourceTree = "<group>"; };
+		33FA477D15050A4817453421A57682AB /* KF.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KF.swift; path = Sources/General/KF.swift; sourceTree = "<group>"; };
+		3458D05B62D9CAEA303FCCC999AE7943 /* ChartViewBase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartViewBase.swift; path = Source/Charts/Charts/ChartViewBase.swift; sourceTree = "<group>"; };
+		355D01EA4550BB145A9D9189A78F0383 /* CandleChartDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CandleChartDataProvider.swift; path = Source/Charts/Interfaces/CandleChartDataProvider.swift; sourceTree = "<group>"; };
+		35E36AD2D07A421179DFEB763F92A2AF /* DisplayLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DisplayLink.swift; path = Sources/Utility/DisplayLink.swift; sourceTree = "<group>"; };
+		373B5E25765E67F6ED957C893936E1D6 /* ViewPortHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ViewPortHandler.swift; path = Source/Charts/Utils/ViewPortHandler.swift; sourceTree = "<group>"; };
+		387B23D9B97D0851405661B4323C18D7 /* RequestModifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestModifier.swift; path = Sources/Networking/RequestModifier.swift; sourceTree = "<group>"; };
+		38D562CB38449026D557C24DCC9AE513 /* PieRadarHighlighter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieRadarHighlighter.swift; path = Source/Charts/Highlight/PieRadarHighlighter.swift; sourceTree = "<group>"; };
+		392BE20ED320C028AE859D89B7D1CF96 /* LineScatterCandleRadarRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineScatterCandleRadarRenderer.swift; path = Source/Charts/Renderers/LineScatterCandleRadarRenderer.swift; sourceTree = "<group>"; };
+		39E09C6DF5175B41A8187D5E58CD37D8 /* YAxisRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YAxisRenderer.swift; path = Source/Charts/Renderers/YAxisRenderer.swift; sourceTree = "<group>"; };
+		3AAA30B71F7D4AEB1BBC3FBAC96C5008 /* PieChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/PieChartDataSet.swift; sourceTree = "<group>"; };
+		3B40A5CBF2F3D858D0D3147646B001B2 /* Placeholder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Placeholder.swift; path = Sources/Image/Placeholder.swift; sourceTree = "<group>"; };
+		3BC4E05CBB27F7D78570ED9858A8B9BB /* NSButton+Kingfisher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "NSButton+Kingfisher.swift"; path = "Sources/Extensions/NSButton+Kingfisher.swift"; sourceTree = "<group>"; };
+		3FF7C6CF55AAF9C25527D6EDEB1448F6 /* Charts-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Charts-umbrella.h"; sourceTree = "<group>"; };
+		3FFE13C055B3E2DBCFDE0DB20091C081 /* DefaultValueFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefaultValueFormatter.swift; path = Source/Charts/Formatters/DefaultValueFormatter.swift; sourceTree = "<group>"; };
+		416F5E777FECAFD8D4C121D7F299F6C5 /* XAxisRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = XAxisRenderer.swift; path = Source/Charts/Renderers/XAxisRenderer.swift; sourceTree = "<group>"; };
+		42E2D9C6B43ED479E050F2F7C8B4A716 /* RadarChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RadarChartData.swift; path = Source/Charts/Data/Implementations/Standard/RadarChartData.swift; sourceTree = "<group>"; };
+		44270E8CE66C07DA771E3BA103CC04F9 /* ValueFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ValueFormatter.swift; path = Source/Charts/Formatters/ValueFormatter.swift; sourceTree = "<group>"; };
+		449F786EEF9AB64D605BAA663628453C /* BarLineScatterCandleBubbleChartDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarLineScatterCandleBubbleChartDataProvider.swift; path = Source/Charts/Interfaces/BarLineScatterCandleBubbleChartDataProvider.swift; sourceTree = "<group>"; };
+		44CEC3AE769E2790D6615CCB0A837E94 /* ChartAnimationEasing.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartAnimationEasing.swift; path = Source/Charts/Animation/ChartAnimationEasing.swift; sourceTree = "<group>"; };
+		45180B0584741C2CE6F9DCCE2293DCB8 /* DefaultAxisValueFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefaultAxisValueFormatter.swift; path = Source/Charts/Formatters/DefaultAxisValueFormatter.swift; sourceTree = "<group>"; };
+		453DAFC98205B0850C9E39A8032863D0 /* ChartBaseDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartBaseDataSet.swift; path = Source/Charts/Data/Implementations/ChartBaseDataSet.swift; sourceTree = "<group>"; };
+		4653BFEC692F4D92722684BDF00A8982 /* GIFAnimatedImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GIFAnimatedImage.swift; path = Sources/Image/GIFAnimatedImage.swift; sourceTree = "<group>"; };
+		46624D75AA275094DA6369507F4D7B3E /* BubbleChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BubbleChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/BubbleChartDataSet.swift; sourceTree = "<group>"; };
+		46EF369481A46D6E274EE9D359F5EABB /* Marker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Marker.swift; path = Source/Charts/Components/Marker.swift; sourceTree = "<group>"; };
+		47C2966CFC502C025328B3AC6CB6FA1C /* CandleChartDataEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CandleChartDataEntry.swift; path = Source/Charts/Data/Implementations/Standard/CandleChartDataEntry.swift; sourceTree = "<group>"; };
+		48C9912DF950A765E90AC6E5EDD9EEB1 /* Highlighter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Highlighter.swift; path = Source/Charts/Highlight/Highlighter.swift; sourceTree = "<group>"; };
+		4A884AD9BF3D7003F4B8FBBA3534022D /* BarChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarChartView.swift; path = Source/Charts/Charts/BarChartView.swift; sourceTree = "<group>"; };
+		4B4AB1858D897A680C04596F1F8F68A9 /* YAxisRendererRadarChart.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YAxisRendererRadarChart.swift; path = Source/Charts/Renderers/YAxisRendererRadarChart.swift; sourceTree = "<group>"; };
+		4BCFAAD8A9F034266F48E638F5F53C83 /* ChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/ChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		4BF3AE5BB1A8F8E3C2AD55D33AA64F56 /* AnimatedMoveViewJob.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnimatedMoveViewJob.swift; path = Source/Charts/Jobs/AnimatedMoveViewJob.swift; sourceTree = "<group>"; };
+		4C39E498AEEABD34F25642BB6C9FCF79 /* Charts.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Charts.debug.xcconfig; sourceTree = "<group>"; };
+		4C8306F8EABB782E78D228D7B3912534 /* BarLineScatterCandleBubbleChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarLineScatterCandleBubbleChartData.swift; path = Source/Charts/Data/Implementations/Standard/BarLineScatterCandleBubbleChartData.swift; sourceTree = "<group>"; };
+		4D3CB74EDBC6855027B8B7BB13AA7A26 /* KFOptionsSetter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KFOptionsSetter.swift; path = Sources/General/KFOptionsSetter.swift; sourceTree = "<group>"; };
+		4DBBC38FC35AEE8D83E1036C6A60CCDC /* PieHighlighter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieHighlighter.swift; path = Source/Charts/Highlight/PieHighlighter.swift; sourceTree = "<group>"; };
+		4FE65B9F8671992825FD2F65A94CF61F /* ChartDataEntryBase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartDataEntryBase.swift; path = Source/Charts/Data/Implementations/Standard/ChartDataEntryBase.swift; sourceTree = "<group>"; };
+		50E612674597493DCD38412C6023545A /* LineRadarRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineRadarRenderer.swift; path = Source/Charts/Renderers/LineRadarRenderer.swift; sourceTree = "<group>"; };
+		50FBFAF2E803BE296FC1CE0A3DEE8D7D /* CPListItem+Kingfisher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "CPListItem+Kingfisher.swift"; path = "Sources/Extensions/CPListItem+Kingfisher.swift"; sourceTree = "<group>"; };
+		51D707E3A87B487EC40FD7BBC45529CD /* BubbleChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BubbleChartView.swift; path = Source/Charts/Charts/BubbleChartView.swift; sourceTree = "<group>"; };
+		52A3101816B1DB96A448F5A1654E3489 /* YAxisRendererHorizontalBarChart.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YAxisRendererHorizontalBarChart.swift; path = Source/Charts/Renderers/YAxisRendererHorizontalBarChart.swift; sourceTree = "<group>"; };
+		5388DB72565F1A6484CBD57E9543490D /* LineRadarChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineRadarChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/LineRadarChartDataSet.swift; sourceTree = "<group>"; };
+		5486AE59198388B589F47C00081863D9 /* Description.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Description.swift; path = Source/Charts/Components/Description.swift; sourceTree = "<group>"; };
+		55A125835E5A30D2470C5F3D15F27664 /* Pods-LightAid-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-LightAid-frameworks.sh"; sourceTree = "<group>"; };
+		56A22A385CA5092D44ED0D6756EE4E0A /* BarChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarChartData.swift; path = Source/Charts/Data/Implementations/Standard/BarChartData.swift; sourceTree = "<group>"; };
+		5929B6B91CE648CCD913AEFF96BF7186 /* ChartDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartDataProvider.swift; path = Source/Charts/Interfaces/ChartDataProvider.swift; sourceTree = "<group>"; };
+		5DBD634F645096B1F7C872ADEF5AE043 /* CallbackQueue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CallbackQueue.swift; path = Sources/Utility/CallbackQueue.swift; sourceTree = "<group>"; };
+		5EE77CA26C3A9C5CE94A6C89C14952EE /* Compacted.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Compacted.swift; path = Sources/Algorithms/Compacted.swift; sourceTree = "<group>"; };
+		60ACD075C6ECBDF98FAA8DEA64AD082F /* KingfisherManager+LivePhoto.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "KingfisherManager+LivePhoto.swift"; path = "Sources/General/KingfisherManager+LivePhoto.swift"; sourceTree = "<group>"; };
+		62B60B7D4416BC565A660C1AFD4EF37D /* Reductions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Reductions.swift; path = Sources/Algorithms/Reductions.swift; sourceTree = "<group>"; };
+		63C92A860DE9836C7F68CB5F50555743 /* Chain.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Chain.swift; path = Sources/Algorithms/Chain.swift; sourceTree = "<group>"; };
+		63DE9BB8E9BD568D94FE33A29651539D /* DataApproximator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataApproximator.swift; path = Source/Charts/Filters/DataApproximator.swift; sourceTree = "<group>"; };
+		6408B472E328F3DE7E35A7D46818D823 /* AxisValueFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AxisValueFormatter.swift; path = Source/Charts/Formatters/AxisValueFormatter.swift; sourceTree = "<group>"; };
+		678E76004ECFAE8880AE2996EA4C9767 /* CacheSerializer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CacheSerializer.swift; path = Sources/Cache/CacheSerializer.swift; sourceTree = "<group>"; };
+		67AE1B25EDD0AD36FE30E770D54C6E43 /* CandleStickChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CandleStickChartRenderer.swift; path = Source/Charts/Renderers/CandleStickChartRenderer.swift; sourceTree = "<group>"; };
+		68054706AD121D6D60F1619D53942A43 /* RadarHighlighter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RadarHighlighter.swift; path = Source/Charts/Highlight/RadarHighlighter.swift; sourceTree = "<group>"; };
+		682B2C701D956553C79E2CD8FA9EB86C /* PHPickerResultImageDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PHPickerResultImageDataProvider.swift; path = Sources/General/ImageSource/PHPickerResultImageDataProvider.swift; sourceTree = "<group>"; };
+		691B5EB992125880ABE3B7F2E7957BB2 /* ImageDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageDataProvider.swift; path = Sources/General/ImageSource/ImageDataProvider.swift; sourceTree = "<group>"; };
+		6ABB6AD7864976A541D24F04126E21F7 /* Charts-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Charts-prefix.pch"; sourceTree = "<group>"; };
+		6BEE67A2DF12DCB6DDDEE7C78E5CBDBD /* AxisRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AxisRenderer.swift; path = Source/Charts/Renderers/AxisRenderer.swift; sourceTree = "<group>"; };
+		6BEF1FA2867F854B2877B225CE5D0A88 /* KingfisherOptionsInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KingfisherOptionsInfo.swift; path = Sources/General/KingfisherOptionsInfo.swift; sourceTree = "<group>"; };
+		6D24EC0544B2F16C8F56208553E54C74 /* ZoomViewJob.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ZoomViewJob.swift; path = Source/Charts/Jobs/ZoomViewJob.swift; sourceTree = "<group>"; };
+		6DBB2C98CB6531E75CEDBEB56A367A27 /* MarkerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MarkerView.swift; path = Source/Charts/Components/MarkerView.swift; sourceTree = "<group>"; };
+		6DEC574FE789E1BCDF8156B73CFB427B /* GraphicsContext.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GraphicsContext.swift; path = Sources/Image/GraphicsContext.swift; sourceTree = "<group>"; };
+		6E038E5D566CF4B10846AE522E622D50 /* ChevronDownShapeRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChevronDownShapeRenderer.swift; path = Source/Charts/Renderers/Scatter/ChevronDownShapeRenderer.swift; sourceTree = "<group>"; };
+		6E0C39761B4404D54324B130327C39A4 /* BarLineScatterCandleBubbleChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarLineScatterCandleBubbleChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/BarLineScatterCandleBubbleChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		6FB6A6E80767C438A113A7A74B70F59A /* LineChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/LineChartDataSet.swift; sourceTree = "<group>"; };
+		70D3F00E62EF0DB59CEDA59E48BCAFB1 /* ViewPortJob.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ViewPortJob.swift; path = Source/Charts/Jobs/ViewPortJob.swift; sourceTree = "<group>"; };
+		70EF49FE6D7063B52AF462EA451EB36A /* PieRadarChartViewBase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieRadarChartViewBase.swift; path = Source/Charts/Charts/PieRadarChartViewBase.swift; sourceTree = "<group>"; };
+		70F04B0780D63896911291E37E6E5E15 /* LineScatterCandleRadarChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineScatterCandleRadarChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/LineScatterCandleRadarChartDataSet.swift; sourceTree = "<group>"; };
+		72FA4896AE027C58F50B87118FA8CF24 /* LineChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/LineChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		72FC9535FFF63330A166F728A7BA57A0 /* CombinedChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CombinedChartView.swift; path = Source/Charts/Charts/CombinedChartView.swift; sourceTree = "<group>"; };
+		733218995F3DBBD0E0AD516011E1F244 /* SwiftAlgorithms-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SwiftAlgorithms-Info.plist"; sourceTree = "<group>"; };
+		75348E13F3C65C0A8D3A2CCC1FCC1320 /* ImageCache.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageCache.swift; path = Sources/Cache/ImageCache.swift; sourceTree = "<group>"; };
+		761A5AC3C00B280B0CDA02451CBCD54F /* EitherSequence.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EitherSequence.swift; path = Sources/Algorithms/EitherSequence.swift; sourceTree = "<group>"; };
+		76992DFE050D812C97266145B1DC3777 /* LineChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineChartRenderer.swift; path = Source/Charts/Renderers/LineChartRenderer.swift; sourceTree = "<group>"; };
+		77FC1F4BBD51218831C8616F25666A8A /* CandleChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CandleChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/CandleChartDataSet.swift; sourceTree = "<group>"; };
+		7861264B79B62970C53510C3A926321A /* UIButton+Kingfisher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "UIButton+Kingfisher.swift"; path = "Sources/Extensions/UIButton+Kingfisher.swift"; sourceTree = "<group>"; };
+		78DA041555B7F67899F5300E4CE4231A /* ChevronUpShapeRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChevronUpShapeRenderer.swift; path = Source/Charts/Renderers/Scatter/ChevronUpShapeRenderer.swift; sourceTree = "<group>"; };
+		79D9F2189D1F2A2C723F9A4D627B53F8 /* HorizontalBarChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HorizontalBarChartRenderer.swift; path = Source/Charts/Renderers/HorizontalBarChartRenderer.swift; sourceTree = "<group>"; };
+		7A3BFAF850432D08D1C6D10D5BA02F14 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7ACB140498EBEC1662D8F43956DCEAF9 /* DataRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataRenderer.swift; path = Source/Charts/Renderers/DataRenderer.swift; sourceTree = "<group>"; };
+		7B48AA5A507922744CE3D94070A39A83 /* CombinedChartDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CombinedChartDataProvider.swift; path = Source/Charts/Interfaces/CombinedChartDataProvider.swift; sourceTree = "<group>"; };
+		7BA074AB78BA90BF177567529CECE441 /* Source.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Source.swift; path = Sources/General/ImageSource/Source.swift; sourceTree = "<group>"; };
+		7C8C238BABE65602040C738151E1021D /* Filter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Filter.swift; path = Sources/Image/Filter.swift; sourceTree = "<group>"; };
+		7D497A3201D173540BCC8137FAA012CE /* PieChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieChartData.swift; path = Source/Charts/Data/Implementations/Standard/PieChartData.swift; sourceTree = "<group>"; };
+		7EA430E0FCC74A05580190F7CA6186EB /* ImageDrawing.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageDrawing.swift; path = Sources/Image/ImageDrawing.swift; sourceTree = "<group>"; };
+		7F3678489EE26A28296114F3508A25AE /* HorizontalBarChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HorizontalBarChartView.swift; path = Source/Charts/Charts/HorizontalBarChartView.swift; sourceTree = "<group>"; };
+		7F6194C21A1E27539A3D17515D38AFD5 /* PieChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieChartRenderer.swift; path = Source/Charts/Renderers/PieChartRenderer.swift; sourceTree = "<group>"; };
+		80D4049645F8F39F16A11FDEF2540941 /* LegendEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LegendEntry.swift; path = Source/Charts/Components/LegendEntry.swift; sourceTree = "<group>"; };
+		80E79F305EFB1D74A66D84E5D7CD9956 /* ImageProcessor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageProcessor.swift; path = Sources/Image/ImageProcessor.swift; sourceTree = "<group>"; };
+		8204A55027A91ED489D8E7863AA5D782 /* Permutations.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Permutations.swift; path = Sources/Algorithms/Permutations.swift; sourceTree = "<group>"; };
+		8232945EC4EE36098AF967A1BA4A812B /* Joined.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Joined.swift; path = Sources/Algorithms/Joined.swift; sourceTree = "<group>"; };
+		82938CB06FD5FF4334F1927531CBEAEC /* TransformerHorizontalBarChart.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TransformerHorizontalBarChart.swift; path = Source/Charts/Utils/TransformerHorizontalBarChart.swift; sourceTree = "<group>"; };
+		82C91E0B2142AB1D686A6919D39835AF /* LineRadarChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineRadarChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/LineRadarChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		872CBFB9F4183C111672FC8BE206624A /* Platform+Touch Handling.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Platform+Touch Handling.swift"; path = "Source/Charts/Utils/Platform+Touch Handling.swift"; sourceTree = "<group>"; };
+		88FC23BB7E4F369B09969A70D2C8D390 /* PieChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/PieChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		8C7F67D84797E002C6C05FE0EA814100 /* AxisBase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AxisBase.swift; path = Source/Charts/Components/AxisBase.swift; sourceTree = "<group>"; };
+		8D9CBBE4D7BA3801F6F4EBA60ADF1F0D /* Box.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Box.swift; path = Sources/Utility/Box.swift; sourceTree = "<group>"; };
+		8E0FFCF7A07F6C6372666234A1DFEEC8 /* Unique.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Unique.swift; path = Sources/Algorithms/Unique.swift; sourceTree = "<group>"; };
+		8E7204BFC93DA17A4AA598F0D4A4E441 /* NetworkMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NetworkMonitor.swift; path = Sources/Networking/NetworkMonitor.swift; sourceTree = "<group>"; };
+		8E9ED568DB5B82BFE592D36732E3FD65 /* Pods-LightAid-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-LightAid-Info.plist"; sourceTree = "<group>"; };
+		910BE9B6FFEDC459F3657A6FFDA52E14 /* YAxis.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YAxis.swift; path = Source/Charts/Components/YAxis.swift; sourceTree = "<group>"; };
+		91455CCD5428F22C488A351D8E9994DB /* BarChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/BarChartDataSet.swift; sourceTree = "<group>"; };
+		91795404B77BF909631C247C4C7372F9 /* Charts.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Charts.modulemap; sourceTree = "<group>"; };
+		91CD374BBDE9146F817A02DFAA5A550B /* Rotate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Rotate.swift; path = Sources/Algorithms/Rotate.swift; sourceTree = "<group>"; };
+		924347F9AFFFD894969CEA34643E802F /* SessionDataTask.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SessionDataTask.swift; path = Sources/Networking/SessionDataTask.swift; sourceTree = "<group>"; };
+		95AA7E2A545953C5D9BEFEE2EEA77019 /* AnimatedZoomViewJob.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnimatedZoomViewJob.swift; path = Source/Charts/Jobs/AnimatedZoomViewJob.swift; sourceTree = "<group>"; };
+		96A76C904DF8F0AE7FC752C166425D8B /* Platform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Platform.swift; path = Source/Charts/Utils/Platform.swift; sourceTree = "<group>"; };
+		97980662D06720A1CA06BD03F752F578 /* LineChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineChartView.swift; path = Source/Charts/Charts/LineChartView.swift; sourceTree = "<group>"; };
+		9934F0609CEB78433B5B2259896839FF /* BarChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarChartRenderer.swift; path = Source/Charts/Renderers/BarChartRenderer.swift; sourceTree = "<group>"; };
+		997F8BC19E618B9A8095916A062ABE09 /* SwiftAlgorithms-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SwiftAlgorithms-prefix.pch"; sourceTree = "<group>"; };
+		99A4B624C35628A128CC74BC636B00A5 /* ChartDataEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartDataEntry.swift; path = Source/Charts/Data/Implementations/Standard/ChartDataEntry.swift; sourceTree = "<group>"; };
+		9B9BE584FA448DB9AA40735496EAC5AB /* LivePhotoSource.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LivePhotoSource.swift; path = Sources/General/ImageSource/LivePhotoSource.swift; sourceTree = "<group>"; };
+		9C85532B692420F428B037B2B3411A6D /* Indicator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Indicator.swift; path = Sources/Views/Indicator.swift; sourceTree = "<group>"; };
+		9D8FA6C412E703B4E634B8E855415DAF /* BarHighlighter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarHighlighter.swift; path = Source/Charts/Highlight/BarHighlighter.swift; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9FCA2C1A2471B3133BFF19C389618E37 /* Renderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Renderer.swift; path = Source/Charts/Renderers/Renderer.swift; sourceTree = "<group>"; };
+		A09E45012A329B42C0AC0E5CBBB54301 /* AVAssetImageDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AVAssetImageDataProvider.swift; path = Sources/General/ImageSource/AVAssetImageDataProvider.swift; sourceTree = "<group>"; };
+		A1C1B977ED8804E8AEEC884E7359EE58 /* Charts */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Charts; path = Charts.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1C946C07430DF64AA7CF1CBAC7ADB78 /* ScatterChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScatterChartData.swift; path = Source/Charts/Data/Implementations/Standard/ScatterChartData.swift; sourceTree = "<group>"; };
+		A28A41C0BE854EFCDD16C79D1530B260 /* BubbleChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BubbleChartRenderer.swift; path = Source/Charts/Renderers/BubbleChartRenderer.swift; sourceTree = "<group>"; };
+		A2D3728D85EE005B2BDC31BC380FE938 /* ImageContext.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageContext.swift; path = Sources/SwiftUI/ImageContext.swift; sourceTree = "<group>"; };
+		A3FADE8BB3633C9DB2BE4725F825502D /* Platform+Color.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Platform+Color.swift"; path = "Source/Charts/Utils/Platform+Color.swift"; sourceTree = "<group>"; };
+		A42697F0CED52B1F54C6BF2FA215F3D9 /* DiskStorage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DiskStorage.swift; path = Sources/Cache/DiskStorage.swift; sourceTree = "<group>"; };
+		A552BFE6E1557D74C2B171D67BBB89FF /* XAxisRendererRadarChart.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = XAxisRendererRadarChart.swift; path = Source/Charts/Renderers/XAxisRendererRadarChart.swift; sourceTree = "<group>"; };
+		A5F402E1D2492F6F810F032E3DCD200B /* Resource.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Resource.swift; path = Sources/General/ImageSource/Resource.swift; sourceTree = "<group>"; };
+		A6C62DA78D6A1B2EDC1F6F59BFC3EAA1 /* BubbleChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BubbleChartData.swift; path = Source/Charts/Data/Implementations/Standard/BubbleChartData.swift; sourceTree = "<group>"; };
+		A835201236D429450B23147784FDE1E8 /* Suffix.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Suffix.swift; path = Sources/Algorithms/Suffix.swift; sourceTree = "<group>"; };
+		A9C0CF0C81A524A5B512C475E001647B /* ScatterChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScatterChartRenderer.swift; path = Source/Charts/Renderers/ScatterChartRenderer.swift; sourceTree = "<group>"; };
+		AA85BAA45A149E70F795680751E1A147 /* BarLineScatterCandleBubbleRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarLineScatterCandleBubbleRenderer.swift; path = Source/Charts/Renderers/BarLineScatterCandleBubbleRenderer.swift; sourceTree = "<group>"; };
+		AB03A2CC11DB42BA3ED233AE3BE85090 /* ScatterChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScatterChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/ScatterChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		ABD28CBED8A4DABDDE02AB3395452209 /* MinMax.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MinMax.swift; path = Sources/Algorithms/MinMax.swift; sourceTree = "<group>"; };
+		AD55645FCC9B2C081BF75ECE3D7C2CE5 /* PHLivePhotoView+Kingfisher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "PHLivePhotoView+Kingfisher.swift"; path = "Sources/Extensions/PHLivePhotoView+Kingfisher.swift"; sourceTree = "<group>"; };
+		AE26F7EDE13F73A95EC656738EFEEA1A /* BarLineScatterCandleBubbleChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarLineScatterCandleBubbleChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/BarLineScatterCandleBubbleChartDataSet.swift; sourceTree = "<group>"; };
+		B350623E174CCC5DF34C4DF7F9A6EC77 /* Kingfisher-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Kingfisher-dummy.m"; sourceTree = "<group>"; };
+		B45CA1690F8E57965C78A51F51CCA870 /* Result.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Result.swift; path = Sources/Utility/Result.swift; sourceTree = "<group>"; };
+		B50B488F263179FC161186B14A47AB19 /* LegendRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LegendRenderer.swift; path = Source/Charts/Renderers/LegendRenderer.swift; sourceTree = "<group>"; };
+		B540E8540CD2F03DB01B1984FEC9A6E1 /* DataApproximator+N.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "DataApproximator+N.swift"; path = "Source/Charts/Filters/DataApproximator+N.swift"; sourceTree = "<group>"; };
+		B595052976AE75B63BFCBE3F192877A7 /* ChartHighlighter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartHighlighter.swift; path = Source/Charts/Highlight/ChartHighlighter.swift; sourceTree = "<group>"; };
+		B715CB6E721D5098231A5FE7F6EAC418 /* ChartLimitLine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartLimitLine.swift; path = Source/Charts/Components/ChartLimitLine.swift; sourceTree = "<group>"; };
+		B7CA0CC978BD8CBD3D028D63E1F4F6AA /* BarChartDataEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarChartDataEntry.swift; path = Source/Charts/Data/Implementations/Standard/BarChartDataEntry.swift; sourceTree = "<group>"; };
+		B968D8A21343535EC2FB382831E8E6D0 /* SessionDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SessionDelegate.swift; path = Sources/Networking/SessionDelegate.swift; sourceTree = "<group>"; };
+		BA33C45F364CFDA78E7721CB16CB9F7B /* AnimatedImageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnimatedImageView.swift; path = Sources/Views/AnimatedImageView.swift; sourceTree = "<group>"; };
+		BA8A8D5EEA9668AA08070FA000057BDF /* SwiftAlgorithms.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SwiftAlgorithms.modulemap; sourceTree = "<group>"; };
+		BAFE8C011F4549C5E08FF00EC2791F48 /* ImageModifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageModifier.swift; path = Sources/Networking/ImageModifier.swift; sourceTree = "<group>"; };
+		BB1626737C813683FBB9DC782FC5AEB6 /* Kingfisher-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Kingfisher-Info.plist"; sourceTree = "<group>"; };
+		BB41C8419C0E273BE3BF35640D1BCFBB /* ImageDownloaderDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageDownloaderDelegate.swift; path = Sources/Networking/ImageDownloaderDelegate.swift; sourceTree = "<group>"; };
+		BD8EE76C6BF654177F81296C52CE557C /* FirstNonNil.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FirstNonNil.swift; path = Sources/Algorithms/FirstNonNil.swift; sourceTree = "<group>"; };
+		BD950CC00C57D88260936EDB71B3F7F1 /* Charts.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Charts.release.xcconfig; sourceTree = "<group>"; };
+		BE59C05CEF4CF3382DEF184F37DAAAF7 /* AuthenticationChallengeResponsable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AuthenticationChallengeResponsable.swift; path = Sources/Networking/AuthenticationChallengeResponsable.swift; sourceTree = "<group>"; };
+		BF23838A11D2BEEEA82A7BC4621141B2 /* BarChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/BarChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		BF444700142296BB136C920E398E83BD /* ScatterChartDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScatterChartDataProvider.swift; path = Source/Charts/Interfaces/ScatterChartDataProvider.swift; sourceTree = "<group>"; };
+		BF5E0A0A7FB2ADB3BA99DD9E896C0DEE /* CombinedHighlighter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CombinedHighlighter.swift; path = Source/Charts/Highlight/CombinedHighlighter.swift; sourceTree = "<group>"; };
+		C1F36DDBDAA682E8976F30508924A675 /* CandleChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CandleChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/CandleChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		C298ABB78D9B05529B89D8322DB2E7B0 /* Kingfisher-Kingfisher */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "Kingfisher-Kingfisher"; path = Kingfisher.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		C306665375C567005C62A7B14EA61EDB /* KFImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KFImage.swift; path = Sources/SwiftUI/KFImage.swift; sourceTree = "<group>"; };
+		C3F44C782D64D7EB20B61CE3844EBFAD /* Kingfisher */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Kingfisher; path = Kingfisher.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C420FF4EE3D90770878633B80902F1FB /* Charts-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Charts-dummy.m"; sourceTree = "<group>"; };
+		C4A68BB5291F665C09BE798BB7107512 /* ImageDownloader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageDownloader.swift; path = Sources/Networking/ImageDownloader.swift; sourceTree = "<group>"; };
+		C527DED7A9B0753359706D5027C842BD /* Transformer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Transformer.swift; path = Source/Charts/Utils/Transformer.swift; sourceTree = "<group>"; };
+		C74083AA64F1B4C152FA8D6566C30B9A /* Trim.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Trim.swift; path = Sources/Algorithms/Trim.swift; sourceTree = "<group>"; };
+		C794A8AE49C0EB486F4007102C306AD8 /* SwiftAlgorithms.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SwiftAlgorithms.debug.xcconfig; sourceTree = "<group>"; };
+		C92EC9F79B7272B164E13606D46FDA87 /* Pods-LightAid.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-LightAid.release.xcconfig"; sourceTree = "<group>"; };
+		CB5DB18D740DC95D4C891BEF307B8535 /* AdjacentPairs.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AdjacentPairs.swift; path = Sources/Algorithms/AdjacentPairs.swift; sourceTree = "<group>"; };
+		CCD7BF4542CF04F2FEDF6EB0FD06EC41 /* Highlight.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Highlight.swift; path = Source/Charts/Highlight/Highlight.swift; sourceTree = "<group>"; };
+		CCDDF2E76B1CE242540A0A6A108393D8 /* Stride.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Stride.swift; path = Sources/Algorithms/Stride.swift; sourceTree = "<group>"; };
+		CD168775C2F23B7D2540629A527161AE /* FormatIndicatedCacheSerializer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FormatIndicatedCacheSerializer.swift; path = Sources/Cache/FormatIndicatedCacheSerializer.swift; sourceTree = "<group>"; };
+		CE83ACF682C0BF21EB45DF8EEB0CD824 /* LineChartDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineChartDataProvider.swift; path = Source/Charts/Interfaces/LineChartDataProvider.swift; sourceTree = "<group>"; };
+		CEF53CD1CD04AA5427D2B6D35D21941F /* Image.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Image.swift; path = Sources/Image/Image.swift; sourceTree = "<group>"; };
+		CFE1000769AD48D75F30AD58583E7AAE /* Intersperse.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Intersperse.swift; path = Sources/Algorithms/Intersperse.swift; sourceTree = "<group>"; };
+		D17CEBB3D5A25E65A5E11B275C8FAE6D /* BarLineChartViewBase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BarLineChartViewBase.swift; path = Source/Charts/Charts/BarLineChartViewBase.swift; sourceTree = "<group>"; };
+		D2D3B90A4EC917FAF1A6E8902B566EC5 /* Platform+Gestures.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Platform+Gestures.swift"; path = "Source/Charts/Utils/Platform+Gestures.swift"; sourceTree = "<group>"; };
+		D313968439C964F9D3A0FD9CD3A4A82B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Sources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D3B008F13153F18F347A36767CBCC386 /* ChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartData.swift; path = Source/Charts/Data/Implementations/Standard/ChartData.swift; sourceTree = "<group>"; };
+		D4E7052012ECF4074BA44784B148C735 /* DefaultFillFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefaultFillFormatter.swift; path = Source/Charts/Formatters/DefaultFillFormatter.swift; sourceTree = "<group>"; };
+		D725F514ABB19E4B026E570B4921EE1F /* Kingfisher-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Kingfisher-prefix.pch"; sourceTree = "<group>"; };
+		D743D0922D834C5405FF7BA9CB4B333C /* RedirectHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RedirectHandler.swift; path = Sources/Networking/RedirectHandler.swift; sourceTree = "<group>"; };
+		D7504AF7D4147564F2A6D4AD7B8AD3C1 /* Kingfisher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Kingfisher.swift; path = Sources/General/Kingfisher.swift; sourceTree = "<group>"; };
+		D8E1EB86954B227E13DAEF987B54F75B /* NetworkMetrics.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NetworkMetrics.swift; path = Sources/Networking/NetworkMetrics.swift; sourceTree = "<group>"; };
+		D9242CCCC3D2EF6C5D344CACC07E50F1 /* Charts-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Charts-Info.plist"; sourceTree = "<group>"; };
+		D977102A1019BABBE6D9F65883354DCB /* Product.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Product.swift; path = Sources/Algorithms/Product.swift; sourceTree = "<group>"; };
+		DB177FAE868D10779720FAF17570AB55 /* FillFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FillFormatter.swift; path = Source/Charts/Formatters/FillFormatter.swift; sourceTree = "<group>"; };
+		DB8417C57CCC882149C60F0B88F56481 /* Sequence+KeyPath.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Sequence+KeyPath.swift"; path = "Source/Charts/Utils/Sequence+KeyPath.swift"; sourceTree = "<group>"; };
+		DBEFB429189698E7962432971F946264 /* ImageBinder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageBinder.swift; path = Sources/SwiftUI/ImageBinder.swift; sourceTree = "<group>"; };
+		DC936D7224839D45FDA4AAAAD54E4748 /* CandleStickChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CandleStickChartView.swift; path = Source/Charts/Charts/CandleStickChartView.swift; sourceTree = "<group>"; };
+		E080AD29222E7DA4459274C4E7EEAB2A /* HasImageComponent+Kingfisher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "HasImageComponent+Kingfisher.swift"; path = "Sources/Extensions/HasImageComponent+Kingfisher.swift"; sourceTree = "<group>"; };
+		E0B428F30D11DFA727FDCDFE940E1E38 /* RadarChartDataSet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RadarChartDataSet.swift; path = Source/Charts/Data/Implementations/Standard/RadarChartDataSet.swift; sourceTree = "<group>"; };
+		E0D49E80A513BF80E8192A809575EF5B /* ShapeRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ShapeRenderer.swift; path = Source/Charts/Renderers/Scatter/ShapeRenderer.swift; sourceTree = "<group>"; };
+		E1059DF3CC1B4FFCE0E94CFCD0E264D9 /* BubbleChartDataEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BubbleChartDataEntry.swift; path = Source/Charts/Data/Implementations/Standard/BubbleChartDataEntry.swift; sourceTree = "<group>"; };
+		E1AF4B06508FC406C6FEC7345D747F7F /* PieChartDataEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PieChartDataEntry.swift; path = Source/Charts/Data/Implementations/Standard/PieChartDataEntry.swift; sourceTree = "<group>"; };
+		E1CF287DF0F9F33B4BC186F2B7C35D93 /* LineChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LineChartData.swift; path = Source/Charts/Data/Implementations/Standard/LineChartData.swift; sourceTree = "<group>"; };
+		E204D2790B4CBA94C4AF5244521747A3 /* CombinedChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CombinedChartRenderer.swift; path = Source/Charts/Renderers/CombinedChartRenderer.swift; sourceTree = "<group>"; };
+		E25055F35E012A1464738F64B218886D /* XShapeRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = XShapeRenderer.swift; path = Source/Charts/Renderers/Scatter/XShapeRenderer.swift; sourceTree = "<group>"; };
+		E251D6257E1557E1E4F1FBA19CC2FF2A /* RetryStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RetryStrategy.swift; path = Sources/Networking/RetryStrategy.swift; sourceTree = "<group>"; };
+		E2E8CE1C74817F67026422ABAAA11455 /* BubbleChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BubbleChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/BubbleChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		E3D350801D11DE91E36FB7DCEE88CF97 /* SquareShapeRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SquareShapeRenderer.swift; path = Source/Charts/Renderers/Scatter/SquareShapeRenderer.swift; sourceTree = "<group>"; };
+		E659D8247B04787E509E81AF75D1915C /* XAxis.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = XAxis.swift; path = Source/Charts/Components/XAxis.swift; sourceTree = "<group>"; };
+		E72DFB1D70BE96D23C5C1E0BF9FD80E7 /* ResourceBundle-Kingfisher-Kingfisher-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-Kingfisher-Kingfisher-Info.plist"; sourceTree = "<group>"; };
+		E8F559F3992212BD53690C964D59FA80 /* KingfisherError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KingfisherError.swift; path = Sources/General/KingfisherError.swift; sourceTree = "<group>"; };
+		E918FB2995E1CFE013794A3B25E6BF65 /* ImageView+Kingfisher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ImageView+Kingfisher.swift"; path = "Sources/Extensions/ImageView+Kingfisher.swift"; sourceTree = "<group>"; };
+		EBA203470CED797987F66274ED106280 /* FlattenCollection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FlattenCollection.swift; path = Sources/Algorithms/FlattenCollection.swift; sourceTree = "<group>"; };
+		EBAD252FC117CE493BA5BA29181A1659 /* Pods-LightAid-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-LightAid-acknowledgements.markdown"; sourceTree = "<group>"; };
+		EBD9D2751AB630EE0E294450EA965C8A /* ImageDownloader+LivePhoto.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ImageDownloader+LivePhoto.swift"; path = "Sources/Networking/ImageDownloader+LivePhoto.swift"; sourceTree = "<group>"; };
+		EC09C77338E7D3B92B807D4DEF830DF6 /* TriangleShapeRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TriangleShapeRenderer.swift; path = Source/Charts/Renderers/Scatter/TriangleShapeRenderer.swift; sourceTree = "<group>"; };
+		EC1B92C1520CB595AB4E421267EF9719 /* ImageDataProcessor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageDataProcessor.swift; path = Sources/Networking/ImageDataProcessor.swift; sourceTree = "<group>"; };
+		EFCA76345624DBA57864ADD0854C71A4 /* ImageTransition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageTransition.swift; path = Sources/Image/ImageTransition.swift; sourceTree = "<group>"; };
+		EFF90DCA8B3A299DBB09EEAF22F783AA /* AnimatedViewPortJob.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnimatedViewPortJob.swift; path = Source/Charts/Jobs/AnimatedViewPortJob.swift; sourceTree = "<group>"; };
+		F0032F1416DBD8149432F7EA87FA70BE /* SwiftAlgorithms.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SwiftAlgorithms.release.xcconfig; sourceTree = "<group>"; };
+		F00EB6C0E19F2B4081DA1F523EEA8F8D /* CrossShapeRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CrossShapeRenderer.swift; path = Source/Charts/Renderers/Scatter/CrossShapeRenderer.swift; sourceTree = "<group>"; };
+		F03C8487BDC181C938B86493E7A2FCC4 /* Kingfisher-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Kingfisher-umbrella.h"; sourceTree = "<group>"; };
+		F12E4ED33E3215FABA7FE7D613E0E690 /* ScatterChartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScatterChartView.swift; path = Source/Charts/Charts/ScatterChartView.swift; sourceTree = "<group>"; };
+		F266C460B05E0D924B0191C62B63B76C /* CombinedChartData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CombinedChartData.swift; path = Source/Charts/Data/Implementations/Standard/CombinedChartData.swift; sourceTree = "<group>"; };
+		F2F0030862A7BE361E8798202C71A493 /* KingfisherManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KingfisherManager.swift; path = Sources/General/KingfisherManager.swift; sourceTree = "<group>"; };
+		F3842757EF065A181E378A183F933D27 /* ImagePrefetcher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImagePrefetcher.swift; path = Sources/Networking/ImagePrefetcher.swift; sourceTree = "<group>"; };
+		F3E7458F7D38C89A9DE4BBACD3450C88 /* SwiftAlgorithms */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SwiftAlgorithms; path = Algorithms.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F63F5D3631092D167FEEC7FE35699384 /* Kingfisher.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Kingfisher.release.xcconfig; sourceTree = "<group>"; };
+		F642489E9401B617E4D8A35EABC9D21F /* RadarChartDataSetProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RadarChartDataSetProtocol.swift; path = Source/Charts/Data/Interfaces/RadarChartDataSetProtocol.swift; sourceTree = "<group>"; };
+		F806BE7E1E0ED7DCF8B765F8D72BFB19 /* Pods-LightAid-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-LightAid-dummy.m"; sourceTree = "<group>"; };
+		F90139C5DB56C2D0F1A8C2D3DD6A303E /* Fill.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Fill.swift; path = Source/Charts/Utils/Fill.swift; sourceTree = "<group>"; };
+		F928E265554EC2274D961BC0537DEA60 /* Animator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Animator.swift; path = Source/Charts/Animation/Animator.swift; sourceTree = "<group>"; };
+		FA192F43CA708E860B2660B3E8EBF3BA /* Pods-LightAid */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-LightAid"; path = Pods_LightAid.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA8C7A2E06C867DADF15100BF2B823FB /* ChartColorTemplates.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChartColorTemplates.swift; path = Source/Charts/Utils/ChartColorTemplates.swift; sourceTree = "<group>"; };
+		FC14DC91934D49E795307D92B76CA057 /* PhotosPickerItemImageDataProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhotosPickerItemImageDataProvider.swift; path = Sources/General/ImageSource/PhotosPickerItemImageDataProvider.swift; sourceTree = "<group>"; };
+		FC2D36A169529C65E757BFDF2B135EA1 /* Indexed.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Indexed.swift; path = Sources/Algorithms/Indexed.swift; sourceTree = "<group>"; };
+		FC8B3AADF627A21A5E29207D7BC60704 /* ExtensionHelpers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtensionHelpers.swift; path = Sources/Utility/ExtensionHelpers.swift; sourceTree = "<group>"; };
+		FD53EAFA0BD80D094AA4292BBE3C641D /* MoveViewJob.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MoveViewJob.swift; path = Source/Charts/Jobs/MoveViewJob.swift; sourceTree = "<group>"; };
+		FE13B579A73F927BE08245EDDBDCFA85 /* RadarChartDataEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RadarChartDataEntry.swift; path = Source/Charts/Data/Implementations/Standard/RadarChartDataEntry.swift; sourceTree = "<group>"; };
+		FEDB062B6FD51F51561F817A633B434D /* RadarChartRenderer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RadarChartRenderer.swift; path = Source/Charts/Renderers/RadarChartRenderer.swift; sourceTree = "<group>"; };
+		FF70285F43FF2B4FF4476DFADB3CB3A3 /* SwiftAlgorithms-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SwiftAlgorithms-dummy.m"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		209E66BAF41A8D46220D29429A5748EF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				748CEF6AD989D2D1C93C95F942EF36EB /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3F3AE6EF2C0DA73BEA2750CB5CF955E2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1DDD58F84A9959C619588D84DD68235 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8CDB123D5C918CACC2508C37E7B4DB04 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9CC0094DB206CA8E1C8F70D6564C25CF /* Accelerate.framework in Frameworks */,
+				4E9B3175C05E0B5F737E435F139746C5 /* CFNetwork.framework in Frameworks */,
+				1EB2D14F470B09C01A2DFE1A40421CE3 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0D71A561C40AB199B388B2BF316C1E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DA688F2B52C3E7F3CD14D2EEEFE598B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9AC2992A98327817F76DE3E91266AA9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0085C48C54B41B270F5FB06792D4A1B9 /* Charts */ = {
+			isa = PBXGroup;
+			children = (
+				EEA5E5F96B023F25A77F947599A926AC /* Core */,
+				F0A07E6069166EF4B4A7886D413D17F7 /* Support Files */,
+			);
+			name = Charts;
+			path = Charts;
+			sourceTree = "<group>";
+		};
+		03C5C200A0787E300053CFA8F53CA094 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A79BE4628FF0D743431D06580DF47AE5 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		05F093EE211F25D159D734E770951DBA /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				26B3E052F1183B51D54448B2DEEFC472 /* Kingfisher.modulemap */,
+				B350623E174CCC5DF34C4DF7F9A6EC77 /* Kingfisher-dummy.m */,
+				BB1626737C813683FBB9DC782FC5AEB6 /* Kingfisher-Info.plist */,
+				D725F514ABB19E4B026E570B4921EE1F /* Kingfisher-prefix.pch */,
+				F03C8487BDC181C938B86493E7A2FCC4 /* Kingfisher-umbrella.h */,
+				0A4C53E8D4959B2DD73C3E3951BB0313 /* Kingfisher.debug.xcconfig */,
+				F63F5D3631092D167FEEC7FE35699384 /* Kingfisher.release.xcconfig */,
+				E72DFB1D70BE96D23C5C1E0BF9FD80E7 /* ResourceBundle-Kingfisher-Kingfisher-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Kingfisher";
+			sourceTree = "<group>";
+		};
+		09A517DCC3F9B05D3E2EF57A7D9B3338 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D313968439C964F9D3A0FD9CD3A4A82B /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		0AAA3B63138F80CB88D14267B1A5BC4C /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0085C48C54B41B270F5FB06792D4A1B9 /* Charts */,
+				A4CBCEB6E3B6958909BE9BB499570E24 /* Kingfisher */,
+				D67346F8D5ADF5954A49390AB943E316 /* SwiftAlgorithms */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		14F535AC79F272B77BF5F10ECF5C8964 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				BA8A8D5EEA9668AA08070FA000057BDF /* SwiftAlgorithms.modulemap */,
+				FF70285F43FF2B4FF4476DFADB3CB3A3 /* SwiftAlgorithms-dummy.m */,
+				733218995F3DBBD0E0AD516011E1F244 /* SwiftAlgorithms-Info.plist */,
+				997F8BC19E618B9A8095916A062ABE09 /* SwiftAlgorithms-prefix.pch */,
+				2DF0715486F5DFAD02AC7C40BD722C43 /* SwiftAlgorithms-umbrella.h */,
+				C794A8AE49C0EB486F4007102C306AD8 /* SwiftAlgorithms.debug.xcconfig */,
+				F0032F1416DBD8149432F7EA87FA70BE /* SwiftAlgorithms.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SwiftAlgorithms";
+			sourceTree = "<group>";
+		};
+		75ED7D38B6CA20CCC688EABBC0105CAD /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				F812122C83AE91A9BFAC63D0DF6B8657 /* Pods-LightAid */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		A4CBCEB6E3B6958909BE9BB499570E24 /* Kingfisher */ = {
+			isa = PBXGroup;
+			children = (
+				BA33C45F364CFDA78E7721CB16CB9F7B /* AnimatedImageView.swift */,
+				BE59C05CEF4CF3382DEF184F37DAAAF7 /* AuthenticationChallengeResponsable.swift */,
+				A09E45012A329B42C0AC0E5CBBB54301 /* AVAssetImageDataProvider.swift */,
+				8D9CBBE4D7BA3801F6F4EBA60ADF1F0D /* Box.swift */,
+				678E76004ECFAE8880AE2996EA4C9767 /* CacheSerializer.swift */,
+				5DBD634F645096B1F7C872ADEF5AE043 /* CallbackQueue.swift */,
+				50FBFAF2E803BE296FC1CE0A3DEE8D7D /* CPListItem+Kingfisher.swift */,
+				0E9D03A43D10A0FDA7EE328617DF1159 /* Delegate.swift */,
+				A42697F0CED52B1F54C6BF2FA215F3D9 /* DiskStorage.swift */,
+				35E36AD2D07A421179DFEB763F92A2AF /* DisplayLink.swift */,
+				0D8B90C770FE22513EBFFB1B56554196 /* Documentation.docc */,
+				FC8B3AADF627A21A5E29207D7BC60704 /* ExtensionHelpers.swift */,
+				7C8C238BABE65602040C738151E1021D /* Filter.swift */,
+				CD168775C2F23B7D2540629A527161AE /* FormatIndicatedCacheSerializer.swift */,
+				4653BFEC692F4D92722684BDF00A8982 /* GIFAnimatedImage.swift */,
+				6DEC574FE789E1BCDF8156B73CFB427B /* GraphicsContext.swift */,
+				E080AD29222E7DA4459274C4E7EEAB2A /* HasImageComponent+Kingfisher.swift */,
+				CEF53CD1CD04AA5427D2B6D35D21941F /* Image.swift */,
+				DBEFB429189698E7962432971F946264 /* ImageBinder.swift */,
+				75348E13F3C65C0A8D3A2CCC1FCC1320 /* ImageCache.swift */,
+				A2D3728D85EE005B2BDC31BC380FE938 /* ImageContext.swift */,
+				EC1B92C1520CB595AB4E421267EF9719 /* ImageDataProcessor.swift */,
+				691B5EB992125880ABE3B7F2E7957BB2 /* ImageDataProvider.swift */,
+				C4A68BB5291F665C09BE798BB7107512 /* ImageDownloader.swift */,
+				EBD9D2751AB630EE0E294450EA965C8A /* ImageDownloader+LivePhoto.swift */,
+				BB41C8419C0E273BE3BF35640D1BCFBB /* ImageDownloaderDelegate.swift */,
+				7EA430E0FCC74A05580190F7CA6186EB /* ImageDrawing.swift */,
+				3355C9C211BBE2F7E23CC134E1FE6845 /* ImageFormat.swift */,
+				BAFE8C011F4549C5E08FF00EC2791F48 /* ImageModifier.swift */,
+				F3842757EF065A181E378A183F933D27 /* ImagePrefetcher.swift */,
+				80E79F305EFB1D74A66D84E5D7CD9956 /* ImageProcessor.swift */,
+				2A24F86C6B4CC42069672248923FBBF4 /* ImageProgressive.swift */,
+				EFCA76345624DBA57864ADD0854C71A4 /* ImageTransition.swift */,
+				E918FB2995E1CFE013794A3B25E6BF65 /* ImageView+Kingfisher.swift */,
+				9C85532B692420F428B037B2B3411A6D /* Indicator.swift */,
+				33FA477D15050A4817453421A57682AB /* KF.swift */,
+				2C924E1E12BADE7A3D1C3155B8F8C670 /* KFAnimatedImage.swift */,
+				C306665375C567005C62A7B14EA61EDB /* KFImage.swift */,
+				311EDA409D5B3D437217E42267F73AFB /* KFImageOptions.swift */,
+				1A87722D61AB1EBDA9DA6F8D702563BA /* KFImageProtocol.swift */,
+				1DA80EBAEAC0C9915A9F93DE3E6B3A09 /* KFImageRenderer.swift */,
+				4D3CB74EDBC6855027B8B7BB13AA7A26 /* KFOptionsSetter.swift */,
+				D7504AF7D4147564F2A6D4AD7B8AD3C1 /* Kingfisher.swift */,
+				E8F559F3992212BD53690C964D59FA80 /* KingfisherError.swift */,
+				F2F0030862A7BE361E8798202C71A493 /* KingfisherManager.swift */,
+				60ACD075C6ECBDF98FAA8DEA64AD082F /* KingfisherManager+LivePhoto.swift */,
+				6BEF1FA2867F854B2877B225CE5D0A88 /* KingfisherOptionsInfo.swift */,
+				9B9BE584FA448DB9AA40735496EAC5AB /* LivePhotoSource.swift */,
+				13B6A129D1F2A0F683883380FA25055C /* MemoryStorage.swift */,
+				D8E1EB86954B227E13DAEF987B54F75B /* NetworkMetrics.swift */,
+				8E7204BFC93DA17A4AA598F0D4A4E441 /* NetworkMonitor.swift */,
+				3BC4E05CBB27F7D78570ED9858A8B9BB /* NSButton+Kingfisher.swift */,
+				2BAB680D71F1059021B6BFBC07E38B2E /* NSTextAttachment+Kingfisher.swift */,
+				AD55645FCC9B2C081BF75ECE3D7C2CE5 /* PHLivePhotoView+Kingfisher.swift */,
+				FC14DC91934D49E795307D92B76CA057 /* PhotosPickerItemImageDataProvider.swift */,
+				682B2C701D956553C79E2CD8FA9EB86C /* PHPickerResultImageDataProvider.swift */,
+				3B40A5CBF2F3D858D0D3147646B001B2 /* Placeholder.swift */,
+				D743D0922D834C5405FF7BA9CB4B333C /* RedirectHandler.swift */,
+				387B23D9B97D0851405661B4323C18D7 /* RequestModifier.swift */,
+				A5F402E1D2492F6F810F032E3DCD200B /* Resource.swift */,
+				B45CA1690F8E57965C78A51F51CCA870 /* Result.swift */,
+				E251D6257E1557E1E4F1FBA19CC2FF2A /* RetryStrategy.swift */,
+				26FC3ADDE9CA98527E08AAA4918F0066 /* Runtime.swift */,
+				924347F9AFFFD894969CEA34643E802F /* SessionDataTask.swift */,
+				B968D8A21343535EC2FB382831E8E6D0 /* SessionDelegate.swift */,
+				2238B7322C0F8D336569C91C8E1CEC96 /* SizeExtensions.swift */,
+				7BA074AB78BA90BF177567529CECE441 /* Source.swift */,
+				012C7961A053E703B2E2D2186D8B4576 /* Storage.swift */,
+				1EC95BD721913FD2226183F6298775EE /* String+SHA256.swift */,
+				7861264B79B62970C53510C3A926321A /* UIButton+Kingfisher.swift */,
+				09A517DCC3F9B05D3E2EF57A7D9B3338 /* Resources */,
+				05F093EE211F25D159D734E770951DBA /* Support Files */,
+			);
+			name = Kingfisher;
+			path = Kingfisher;
+			sourceTree = "<group>";
+		};
+		A79BE4628FF0D743431D06580DF47AE5 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				0835F411AD796930557E6D6FD2D393A6 /* Accelerate.framework */,
+				1145E8A94DDE8391F3FAE545D4948D05 /* CFNetwork.framework */,
+				7A3BFAF850432D08D1C6D10D5BA02F14 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				03C5C200A0787E300053CFA8F53CA094 /* Frameworks */,
+				0AAA3B63138F80CB88D14267B1A5BC4C /* Pods */,
+				FA66358EDE5F8A3E75C5DB6050801FF8 /* Products */,
+				75ED7D38B6CA20CCC688EABBC0105CAD /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D67346F8D5ADF5954A49390AB943E316 /* SwiftAlgorithms */ = {
+			isa = PBXGroup;
+			children = (
+				CB5DB18D740DC95D4C891BEF307B8535 /* AdjacentPairs.swift */,
+				63C92A860DE9836C7F68CB5F50555743 /* Chain.swift */,
+				1CC304F4AE74C71464FB18BCF03073FC /* Chunked.swift */,
+				0803D30EBD9526ECC6D13086038DC2C5 /* Combinations.swift */,
+				5EE77CA26C3A9C5CE94A6C89C14952EE /* Compacted.swift */,
+				0890B1A584CBE1B99A6420E3A2F8E7E3 /* Cycle.swift */,
+				761A5AC3C00B280B0CDA02451CBCD54F /* EitherSequence.swift */,
+				BD8EE76C6BF654177F81296C52CE557C /* FirstNonNil.swift */,
+				EBA203470CED797987F66274ED106280 /* FlattenCollection.swift */,
+				FC2D36A169529C65E757BFDF2B135EA1 /* Indexed.swift */,
+				CFE1000769AD48D75F30AD58583E7AAE /* Intersperse.swift */,
+				8232945EC4EE36098AF967A1BA4A812B /* Joined.swift */,
+				ABD28CBED8A4DABDDE02AB3395452209 /* MinMax.swift */,
+				267B67A462C8AD661320F2DC651A812C /* Partition.swift */,
+				8204A55027A91ED489D8E7863AA5D782 /* Permutations.swift */,
+				D977102A1019BABBE6D9F65883354DCB /* Product.swift */,
+				62B60B7D4416BC565A660C1AFD4EF37D /* Reductions.swift */,
+				91CD374BBDE9146F817A02DFAA5A550B /* Rotate.swift */,
+				2B4E2165DB7577597766C6211CD29C0B /* Split.swift */,
+				CCDDF2E76B1CE242540A0A6A108393D8 /* Stride.swift */,
+				A835201236D429450B23147784FDE1E8 /* Suffix.swift */,
+				C74083AA64F1B4C152FA8D6566C30B9A /* Trim.swift */,
+				8E0FFCF7A07F6C6372666234A1DFEEC8 /* Unique.swift */,
+				24D1013C4D8F6C44279E85DFC7B49ADE /* Windows.swift */,
+				14F535AC79F272B77BF5F10ECF5C8964 /* Support Files */,
+			);
+			name = SwiftAlgorithms;
+			path = SwiftAlgorithms;
+			sourceTree = "<group>";
+		};
+		EEA5E5F96B023F25A77F947599A926AC /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				4BF3AE5BB1A8F8E3C2AD55D33AA64F56 /* AnimatedMoveViewJob.swift */,
+				EFF90DCA8B3A299DBB09EEAF22F783AA /* AnimatedViewPortJob.swift */,
+				95AA7E2A545953C5D9BEFEE2EEA77019 /* AnimatedZoomViewJob.swift */,
+				F928E265554EC2274D961BC0537DEA60 /* Animator.swift */,
+				8C7F67D84797E002C6C05FE0EA814100 /* AxisBase.swift */,
+				6BEE67A2DF12DCB6DDDEE7C78E5CBDBD /* AxisRenderer.swift */,
+				6408B472E328F3DE7E35A7D46818D823 /* AxisValueFormatter.swift */,
+				56A22A385CA5092D44ED0D6756EE4E0A /* BarChartData.swift */,
+				B7CA0CC978BD8CBD3D028D63E1F4F6AA /* BarChartDataEntry.swift */,
+				0788280923639BD897A499AEDED2C105 /* BarChartDataProvider.swift */,
+				91455CCD5428F22C488A351D8E9994DB /* BarChartDataSet.swift */,
+				BF23838A11D2BEEEA82A7BC4621141B2 /* BarChartDataSetProtocol.swift */,
+				9934F0609CEB78433B5B2259896839FF /* BarChartRenderer.swift */,
+				4A884AD9BF3D7003F4B8FBBA3534022D /* BarChartView.swift */,
+				9D8FA6C412E703B4E634B8E855415DAF /* BarHighlighter.swift */,
+				D17CEBB3D5A25E65A5E11B275C8FAE6D /* BarLineChartViewBase.swift */,
+				4C8306F8EABB782E78D228D7B3912534 /* BarLineScatterCandleBubbleChartData.swift */,
+				449F786EEF9AB64D605BAA663628453C /* BarLineScatterCandleBubbleChartDataProvider.swift */,
+				AE26F7EDE13F73A95EC656738EFEEA1A /* BarLineScatterCandleBubbleChartDataSet.swift */,
+				6E0C39761B4404D54324B130327C39A4 /* BarLineScatterCandleBubbleChartDataSetProtocol.swift */,
+				AA85BAA45A149E70F795680751E1A147 /* BarLineScatterCandleBubbleRenderer.swift */,
+				A6C62DA78D6A1B2EDC1F6F59BFC3EAA1 /* BubbleChartData.swift */,
+				E1059DF3CC1B4FFCE0E94CFCD0E264D9 /* BubbleChartDataEntry.swift */,
+				10501E880F989A14DCD05649FF1DD7E0 /* BubbleChartDataProvider.swift */,
+				46624D75AA275094DA6369507F4D7B3E /* BubbleChartDataSet.swift */,
+				E2E8CE1C74817F67026422ABAAA11455 /* BubbleChartDataSetProtocol.swift */,
+				A28A41C0BE854EFCDD16C79D1530B260 /* BubbleChartRenderer.swift */,
+				51D707E3A87B487EC40FD7BBC45529CD /* BubbleChartView.swift */,
+				19AD9E7DC77007B9C8A52F5EE314E8FA /* CandleChartData.swift */,
+				47C2966CFC502C025328B3AC6CB6FA1C /* CandleChartDataEntry.swift */,
+				355D01EA4550BB145A9D9189A78F0383 /* CandleChartDataProvider.swift */,
+				77FC1F4BBD51218831C8616F25666A8A /* CandleChartDataSet.swift */,
+				C1F36DDBDAA682E8976F30508924A675 /* CandleChartDataSetProtocol.swift */,
+				67AE1B25EDD0AD36FE30E770D54C6E43 /* CandleStickChartRenderer.swift */,
+				DC936D7224839D45FDA4AAAAD54E4748 /* CandleStickChartView.swift */,
+				44CEC3AE769E2790D6615CCB0A837E94 /* ChartAnimationEasing.swift */,
+				453DAFC98205B0850C9E39A8032863D0 /* ChartBaseDataSet.swift */,
+				FA8C7A2E06C867DADF15100BF2B823FB /* ChartColorTemplates.swift */,
+				D3B008F13153F18F347A36767CBCC386 /* ChartData.swift */,
+				99A4B624C35628A128CC74BC636B00A5 /* ChartDataEntry.swift */,
+				4FE65B9F8671992825FD2F65A94CF61F /* ChartDataEntryBase.swift */,
+				5929B6B91CE648CCD913AEFF96BF7186 /* ChartDataProvider.swift */,
+				245C1259007D7AD1D13FA27132D1B4C6 /* ChartDataSet.swift */,
+				4BCFAAD8A9F034266F48E638F5F53C83 /* ChartDataSetProtocol.swift */,
+				B595052976AE75B63BFCBE3F192877A7 /* ChartHighlighter.swift */,
+				B715CB6E721D5098231A5FE7F6EAC418 /* ChartLimitLine.swift */,
+				1982D441910C57C3A138939A7365F85D /* ChartUtils.swift */,
+				3458D05B62D9CAEA303FCCC999AE7943 /* ChartViewBase.swift */,
+				6E038E5D566CF4B10846AE522E622D50 /* ChevronDownShapeRenderer.swift */,
+				78DA041555B7F67899F5300E4CE4231A /* ChevronUpShapeRenderer.swift */,
+				1F53B471C0B8EFA70A924C5ECAF8F582 /* CircleShapeRenderer.swift */,
+				F266C460B05E0D924B0191C62B63B76C /* CombinedChartData.swift */,
+				7B48AA5A507922744CE3D94070A39A83 /* CombinedChartDataProvider.swift */,
+				E204D2790B4CBA94C4AF5244521747A3 /* CombinedChartRenderer.swift */,
+				72FC9535FFF63330A166F728A7BA57A0 /* CombinedChartView.swift */,
+				BF5E0A0A7FB2ADB3BA99DD9E896C0DEE /* CombinedHighlighter.swift */,
+				224A4096548BAB21A890A12B5F59B831 /* ComponentBase.swift */,
+				F00EB6C0E19F2B4081DA1F523EEA8F8D /* CrossShapeRenderer.swift */,
+				63DE9BB8E9BD568D94FE33A29651539D /* DataApproximator.swift */,
+				B540E8540CD2F03DB01B1984FEC9A6E1 /* DataApproximator+N.swift */,
+				7ACB140498EBEC1662D8F43956DCEAF9 /* DataRenderer.swift */,
+				45180B0584741C2CE6F9DCCE2293DCB8 /* DefaultAxisValueFormatter.swift */,
+				D4E7052012ECF4074BA44784B148C735 /* DefaultFillFormatter.swift */,
+				3FFE13C055B3E2DBCFDE0DB20091C081 /* DefaultValueFormatter.swift */,
+				5486AE59198388B589F47C00081863D9 /* Description.swift */,
+				F90139C5DB56C2D0F1A8C2D3DD6A303E /* Fill.swift */,
+				DB177FAE868D10779720FAF17570AB55 /* FillFormatter.swift */,
+				CCD7BF4542CF04F2FEDF6EB0FD06EC41 /* Highlight.swift */,
+				48C9912DF950A765E90AC6E5EDD9EEB1 /* Highlighter.swift */,
+				79D9F2189D1F2A2C723F9A4D627B53F8 /* HorizontalBarChartRenderer.swift */,
+				7F3678489EE26A28296114F3508A25AE /* HorizontalBarChartView.swift */,
+				28B8CDB5F7DDC3E62E6A9B91046F194D /* HorizontalBarHighlighter.swift */,
+				1A8FE3F9689FA715D7A74B428006E517 /* IndexAxisValueFormatter.swift */,
+				0B1E281F28001DFB992484AF0AC162F7 /* Legend.swift */,
+				80D4049645F8F39F16A11FDEF2540941 /* LegendEntry.swift */,
+				B50B488F263179FC161186B14A47AB19 /* LegendRenderer.swift */,
+				E1CF287DF0F9F33B4BC186F2B7C35D93 /* LineChartData.swift */,
+				CE83ACF682C0BF21EB45DF8EEB0CD824 /* LineChartDataProvider.swift */,
+				6FB6A6E80767C438A113A7A74B70F59A /* LineChartDataSet.swift */,
+				72FA4896AE027C58F50B87118FA8CF24 /* LineChartDataSetProtocol.swift */,
+				76992DFE050D812C97266145B1DC3777 /* LineChartRenderer.swift */,
+				97980662D06720A1CA06BD03F752F578 /* LineChartView.swift */,
+				5388DB72565F1A6484CBD57E9543490D /* LineRadarChartDataSet.swift */,
+				82C91E0B2142AB1D686A6919D39835AF /* LineRadarChartDataSetProtocol.swift */,
+				50E612674597493DCD38412C6023545A /* LineRadarRenderer.swift */,
+				70F04B0780D63896911291E37E6E5E15 /* LineScatterCandleRadarChartDataSet.swift */,
+				0E443F502B77D802DACCF05A98FB0863 /* LineScatterCandleRadarChartDataSetProtocol.swift */,
+				392BE20ED320C028AE859D89B7D1CF96 /* LineScatterCandleRadarRenderer.swift */,
+				46EF369481A46D6E274EE9D359F5EABB /* Marker.swift */,
+				0F6466B2E5668CE405DAD173FB85F2FF /* MarkerImage.swift */,
+				6DBB2C98CB6531E75CEDBEB56A367A27 /* MarkerView.swift */,
+				FD53EAFA0BD80D094AA4292BBE3C641D /* MoveViewJob.swift */,
+				7D497A3201D173540BCC8137FAA012CE /* PieChartData.swift */,
+				E1AF4B06508FC406C6FEC7345D747F7F /* PieChartDataEntry.swift */,
+				3AAA30B71F7D4AEB1BBC3FBAC96C5008 /* PieChartDataSet.swift */,
+				88FC23BB7E4F369B09969A70D2C8D390 /* PieChartDataSetProtocol.swift */,
+				7F6194C21A1E27539A3D17515D38AFD5 /* PieChartRenderer.swift */,
+				06476AA09023A7822F47D4FE0FDDD8F0 /* PieChartView.swift */,
+				4DBBC38FC35AEE8D83E1036C6A60CCDC /* PieHighlighter.swift */,
+				70EF49FE6D7063B52AF462EA451EB36A /* PieRadarChartViewBase.swift */,
+				38D562CB38449026D557C24DCC9AE513 /* PieRadarHighlighter.swift */,
+				96A76C904DF8F0AE7FC752C166425D8B /* Platform.swift */,
+				1D62442656139CDCF91F1B6A64456810 /* Platform+Accessibility.swift */,
+				A3FADE8BB3633C9DB2BE4725F825502D /* Platform+Color.swift */,
+				D2D3B90A4EC917FAF1A6E8902B566EC5 /* Platform+Gestures.swift */,
+				2FBA63297B23237F6DEEA3E39FD03404 /* Platform+Graphics.swift */,
+				872CBFB9F4183C111672FC8BE206624A /* Platform+Touch Handling.swift */,
+				42E2D9C6B43ED479E050F2F7C8B4A716 /* RadarChartData.swift */,
+				FE13B579A73F927BE08245EDDBDCFA85 /* RadarChartDataEntry.swift */,
+				E0B428F30D11DFA727FDCDFE940E1E38 /* RadarChartDataSet.swift */,
+				F642489E9401B617E4D8A35EABC9D21F /* RadarChartDataSetProtocol.swift */,
+				FEDB062B6FD51F51561F817A633B434D /* RadarChartRenderer.swift */,
+				2E5A5EDA35526CF35571F505948A69AF /* RadarChartView.swift */,
+				68054706AD121D6D60F1619D53942A43 /* RadarHighlighter.swift */,
+				31B6B46BF2CD520528832AF1CE72B138 /* Range.swift */,
+				9FCA2C1A2471B3133BFF19C389618E37 /* Renderer.swift */,
+				A1C946C07430DF64AA7CF1CBAC7ADB78 /* ScatterChartData.swift */,
+				BF444700142296BB136C920E398E83BD /* ScatterChartDataProvider.swift */,
+				04C949DD94D6078AFF40946804A03D7C /* ScatterChartDataSet.swift */,
+				AB03A2CC11DB42BA3ED233AE3BE85090 /* ScatterChartDataSetProtocol.swift */,
+				A9C0CF0C81A524A5B512C475E001647B /* ScatterChartRenderer.swift */,
+				F12E4ED33E3215FABA7FE7D613E0E690 /* ScatterChartView.swift */,
+				DB8417C57CCC882149C60F0B88F56481 /* Sequence+KeyPath.swift */,
+				E0D49E80A513BF80E8192A809575EF5B /* ShapeRenderer.swift */,
+				E3D350801D11DE91E36FB7DCEE88CF97 /* SquareShapeRenderer.swift */,
+				C527DED7A9B0753359706D5027C842BD /* Transformer.swift */,
+				82938CB06FD5FF4334F1927531CBEAEC /* TransformerHorizontalBarChart.swift */,
+				EC09C77338E7D3B92B807D4DEF830DF6 /* TriangleShapeRenderer.swift */,
+				44270E8CE66C07DA771E3BA103CC04F9 /* ValueFormatter.swift */,
+				373B5E25765E67F6ED957C893936E1D6 /* ViewPortHandler.swift */,
+				70D3F00E62EF0DB59CEDA59E48BCAFB1 /* ViewPortJob.swift */,
+				E659D8247B04787E509E81AF75D1915C /* XAxis.swift */,
+				416F5E777FECAFD8D4C121D7F299F6C5 /* XAxisRenderer.swift */,
+				00E71C598F13C724EF3718AE94A32317 /* XAxisRendererHorizontalBarChart.swift */,
+				A552BFE6E1557D74C2B171D67BBB89FF /* XAxisRendererRadarChart.swift */,
+				E25055F35E012A1464738F64B218886D /* XShapeRenderer.swift */,
+				910BE9B6FFEDC459F3657A6FFDA52E14 /* YAxis.swift */,
+				39E09C6DF5175B41A8187D5E58CD37D8 /* YAxisRenderer.swift */,
+				52A3101816B1DB96A448F5A1654E3489 /* YAxisRendererHorizontalBarChart.swift */,
+				4B4AB1858D897A680C04596F1F8F68A9 /* YAxisRendererRadarChart.swift */,
+				6D24EC0544B2F16C8F56208553E54C74 /* ZoomViewJob.swift */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		F0A07E6069166EF4B4A7886D413D17F7 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				91795404B77BF909631C247C4C7372F9 /* Charts.modulemap */,
+				C420FF4EE3D90770878633B80902F1FB /* Charts-dummy.m */,
+				D9242CCCC3D2EF6C5D344CACC07E50F1 /* Charts-Info.plist */,
+				6ABB6AD7864976A541D24F04126E21F7 /* Charts-prefix.pch */,
+				3FF7C6CF55AAF9C25527D6EDEB1448F6 /* Charts-umbrella.h */,
+				4C39E498AEEABD34F25642BB6C9FCF79 /* Charts.debug.xcconfig */,
+				BD950CC00C57D88260936EDB71B3F7F1 /* Charts.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Charts";
+			sourceTree = "<group>";
+		};
+		F812122C83AE91A9BFAC63D0DF6B8657 /* Pods-LightAid */ = {
+			isa = PBXGroup;
+			children = (
+				08E20A9E4ED56218AD12DE7711DD5E96 /* Pods-LightAid.modulemap */,
+				EBAD252FC117CE493BA5BA29181A1659 /* Pods-LightAid-acknowledgements.markdown */,
+				045F9792675651E47A000AEA5A22CAB2 /* Pods-LightAid-acknowledgements.plist */,
+				F806BE7E1E0ED7DCF8B765F8D72BFB19 /* Pods-LightAid-dummy.m */,
+				55A125835E5A30D2470C5F3D15F27664 /* Pods-LightAid-frameworks.sh */,
+				8E9ED568DB5B82BFE592D36732E3FD65 /* Pods-LightAid-Info.plist */,
+				338DF816A3466628AC35B0C8ADAFCC51 /* Pods-LightAid-umbrella.h */,
+				04B553E6E3ED9B0AC880E1CB14AD6E35 /* Pods-LightAid.debug.xcconfig */,
+				C92EC9F79B7272B164E13606D46FDA87 /* Pods-LightAid.release.xcconfig */,
+			);
+			name = "Pods-LightAid";
+			path = "Target Support Files/Pods-LightAid";
+			sourceTree = "<group>";
+		};
+		FA66358EDE5F8A3E75C5DB6050801FF8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1C1B977ED8804E8AEEC884E7359EE58 /* Charts */,
+				C3F44C782D64D7EB20B61CE3844EBFAD /* Kingfisher */,
+				C298ABB78D9B05529B89D8322DB2E7B0 /* Kingfisher-Kingfisher */,
+				FA192F43CA708E860B2660B3E8EBF3BA /* Pods-LightAid */,
+				F3E7458F7D38C89A9DE4BBACD3450C88 /* SwiftAlgorithms */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		0B571F82D76B4025110F290D39253AC6 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAD0162AA54F455B75819511B196750C /* Charts-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BE582F8C27BEE52854110F9F9928D83 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0AA625478E51ED52D77712855B33B721 /* SwiftAlgorithms-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B1E921DD242418F60026EC066CE2DE5E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				938C9FB07D764C159182A3D73F88E573 /* Pods-LightAid-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E024B16B951ACA7DBFB0B20BA28ECA1C /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				490835B7CA351B444D155E6889606294 /* Kingfisher-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		08F765883DEF99F7973C7F6B66CC19D3 /* Pods-LightAid */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C83671CFDD5CA649AB595ADA6385B47A /* Build configuration list for PBXNativeTarget "Pods-LightAid" */;
+			buildPhases = (
+				B1E921DD242418F60026EC066CE2DE5E /* Headers */,
+				CA97B4F00C89A7736386885665A1DF60 /* Sources */,
+				A0D71A561C40AB199B388B2BF316C1E5 /* Frameworks */,
+				A58BD4D12B8204FA9EF7C5B987B06647 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				781793DF27985C930E4FBA6B61AC22FD /* PBXTargetDependency */,
+				1791417948490446543658B37EBBD398 /* PBXTargetDependency */,
+				A48B99974DC14037B063B34458BE0ABE /* PBXTargetDependency */,
+			);
+			name = "Pods-LightAid";
+			productName = Pods_LightAid;
+			productReference = FA192F43CA708E860B2660B3E8EBF3BA /* Pods-LightAid */;
+			productType = "com.apple.product-type.framework";
+		};
+		2C511EE63C6E7D5843B971D1E441119E /* SwiftAlgorithms */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44714EB2FF8B3275CD09FD23191102B0 /* Build configuration list for PBXNativeTarget "SwiftAlgorithms" */;
+			buildPhases = (
+				9BE582F8C27BEE52854110F9F9928D83 /* Headers */,
+				47AAEFE6FE830DCFDAEE55A4F85B0EBE /* Sources */,
+				3F3AE6EF2C0DA73BEA2750CB5CF955E2 /* Frameworks */,
+				C3B6569763B2CB36B49A6791D3F075C7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwiftAlgorithms;
+			productName = Algorithms;
+			productReference = F3E7458F7D38C89A9DE4BBACD3450C88 /* SwiftAlgorithms */;
+			productType = "com.apple.product-type.framework";
+		};
+		9828BBC09E9FB1238624113D7456E59E /* Kingfisher-Kingfisher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1C7FC48D9B5A854977A31D06C3C4EB1 /* Build configuration list for PBXNativeTarget "Kingfisher-Kingfisher" */;
+			buildPhases = (
+				2693A17AC60268D4E1C5D93E6330765D /* Sources */,
+				D9AC2992A98327817F76DE3E91266AA9 /* Frameworks */,
+				BAB8D206053395E85420C05F9B3B5AE2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Kingfisher-Kingfisher";
+			productName = Kingfisher;
+			productReference = C298ABB78D9B05529B89D8322DB2E7B0 /* Kingfisher-Kingfisher */;
+			productType = "com.apple.product-type.bundle";
+		};
+		BF03B0B2B8B052092CB5F90CC5FB3757 /* Charts */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00542D245018D0EAE33A6B5F4ADE13B7 /* Build configuration list for PBXNativeTarget "Charts" */;
+			buildPhases = (
+				0B571F82D76B4025110F290D39253AC6 /* Headers */,
+				4A85423DA7A5360FF52A8A614CB9AF16 /* Sources */,
+				209E66BAF41A8D46220D29429A5748EF /* Frameworks */,
+				A4E92600E566DBBC8C17A25E497810C9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E44DFE6CFBE8E332E34A09728913E389 /* PBXTargetDependency */,
+			);
+			name = Charts;
+			productName = Charts;
+			productReference = A1C1B977ED8804E8AEEC884E7359EE58 /* Charts */;
+			productType = "com.apple.product-type.framework";
+		};
+		E8022D22FAA6690B5E1C379C1BCE1491 /* Kingfisher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B308985D0D64338346F4E1D98998573F /* Build configuration list for PBXNativeTarget "Kingfisher" */;
+			buildPhases = (
+				E024B16B951ACA7DBFB0B20BA28ECA1C /* Headers */,
+				CF01EAE301448F7A7D1619E087A211DB /* Sources */,
+				8CDB123D5C918CACC2508C37E7B4DB04 /* Frameworks */,
+				CF5BC3D24FAAA3301EE9DFCC65F38E25 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4857091B37BCC8E9542B0961FD18DBA4 /* PBXTargetDependency */,
+			);
+			name = Kingfisher;
+			productName = Kingfisher;
+			productReference = C3F44C782D64D7EB20B61CE3844EBFAD /* Kingfisher */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FA66358EDE5F8A3E75C5DB6050801FF8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BF03B0B2B8B052092CB5F90CC5FB3757 /* Charts */,
+				E8022D22FAA6690B5E1C379C1BCE1491 /* Kingfisher */,
+				9828BBC09E9FB1238624113D7456E59E /* Kingfisher-Kingfisher */,
+				08F765883DEF99F7973C7F6B66CC19D3 /* Pods-LightAid */,
+				2C511EE63C6E7D5843B971D1E441119E /* SwiftAlgorithms */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A4E92600E566DBBC8C17A25E497810C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A58BD4D12B8204FA9EF7C5B987B06647 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BAB8D206053395E85420C05F9B3B5AE2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F99FE5D38298BE46B387BB497D573656 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3B6569763B2CB36B49A6791D3F075C7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF5BC3D24FAAA3301EE9DFCC65F38E25 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19544EA6692ADB5D733C46E41E11996B /* Kingfisher-Kingfisher in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2693A17AC60268D4E1C5D93E6330765D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		47AAEFE6FE830DCFDAEE55A4F85B0EBE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7412A835F7CB202344ABD5FC9B11040C /* AdjacentPairs.swift in Sources */,
+				9320BAED32F5BCCC7E73AEBCE7EFF12E /* Chain.swift in Sources */,
+				BE5FEDE9930761C163620A9FE2150A60 /* Chunked.swift in Sources */,
+				F1CE5A40D97E504974102BE58E9F8766 /* Combinations.swift in Sources */,
+				C1F0BF3758578210C9A3BDA0C562D0E2 /* Compacted.swift in Sources */,
+				674F5DECF52CF4814EDDA4D0F36FFF9D /* Cycle.swift in Sources */,
+				7C169D30C12155470871A0070F6DF063 /* EitherSequence.swift in Sources */,
+				AA0840D2AF521C774EB66CE88012FBC7 /* FirstNonNil.swift in Sources */,
+				A6619051764EA0F8388EBC7190972822 /* FlattenCollection.swift in Sources */,
+				3D3B88392F6DB6AE68FBACDF37E339F6 /* Indexed.swift in Sources */,
+				C223A81DFDBA1B0C33D97727C98D4E8E /* Intersperse.swift in Sources */,
+				65899727A0DD8207BC23175051172BCA /* Joined.swift in Sources */,
+				4654E0B04E4A0D545377B70CFA56E298 /* MinMax.swift in Sources */,
+				D712A499C998B4676028D5718903D97E /* Partition.swift in Sources */,
+				16A85430E2BC3B0B985B165CE41AE6F6 /* Permutations.swift in Sources */,
+				E02570B2CD310EF491F9444CF8820986 /* Product.swift in Sources */,
+				AAEB023BFC788DCD399410C6EAFA7D55 /* Reductions.swift in Sources */,
+				82D4FC8722626BA1083D220CEE6384EF /* Rotate.swift in Sources */,
+				AE81136306BB27BE0771CD7F19F47506 /* Split.swift in Sources */,
+				30CE9A7FF629B72DAE9F456F37461ED3 /* Stride.swift in Sources */,
+				DD43DAEFAF5DE69257094C208D01451C /* Suffix.swift in Sources */,
+				19F9839D1AF44F3A37D38CC62D07C41B /* SwiftAlgorithms-dummy.m in Sources */,
+				43EA4064DF2F95A9929636352C2AB204 /* Trim.swift in Sources */,
+				9BD056A9DF27F978E8C9A59040F3F74F /* Unique.swift in Sources */,
+				BB025EACDCFCCC6A9E844C8A1F7BEA12 /* Windows.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A85423DA7A5360FF52A8A614CB9AF16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DCE742487AB0BCAAE487CEBEB1A79E8 /* AnimatedMoveViewJob.swift in Sources */,
+				75934F32E2CDBC7656070BF73476091B /* AnimatedViewPortJob.swift in Sources */,
+				21F96BED2C261623EB8294B89CDFE4A0 /* AnimatedZoomViewJob.swift in Sources */,
+				07D090E7DE4D05701B4BE3CAE2DBE814 /* Animator.swift in Sources */,
+				B2D7962C6E73DE88CB1EB7E01B7EA5CC /* AxisBase.swift in Sources */,
+				39A1A10CAED5E36AE62FC3DEF6C27D45 /* AxisRenderer.swift in Sources */,
+				EA5625CAED68BA9D9EC0B175A638175A /* AxisValueFormatter.swift in Sources */,
+				FE07C6DA48B6B24B2A46A147B6BC8596 /* BarChartData.swift in Sources */,
+				F78361ED0D98E43187312900A20DC7F7 /* BarChartDataEntry.swift in Sources */,
+				A9F651F57AEC1781F29D9202C1B7F9E9 /* BarChartDataProvider.swift in Sources */,
+				666AD264353A29C4B2391BB6A4073F68 /* BarChartDataSet.swift in Sources */,
+				5C34DB4C8EBEC88E2FB80A091EBCEEF4 /* BarChartDataSetProtocol.swift in Sources */,
+				E8284622441E919A18D891A50F397100 /* BarChartRenderer.swift in Sources */,
+				5CBFBB9E30221B05945273350E39FB7D /* BarChartView.swift in Sources */,
+				41C2123C4FE7CB491CB6E915F8F2F41C /* BarHighlighter.swift in Sources */,
+				2D065CA8B3A06C57E65B31418B059ACA /* BarLineChartViewBase.swift in Sources */,
+				8EDEAAF0DC533CE17542660ECA5A1066 /* BarLineScatterCandleBubbleChartData.swift in Sources */,
+				B67B9141E6A20BACEF4FD7F49EBA9A11 /* BarLineScatterCandleBubbleChartDataProvider.swift in Sources */,
+				196CD15C87BD7611768B81D968518893 /* BarLineScatterCandleBubbleChartDataSet.swift in Sources */,
+				D3F5CD9586A15E086814038A01B9BB64 /* BarLineScatterCandleBubbleChartDataSetProtocol.swift in Sources */,
+				6E6D19473525185A278FD593E78775F7 /* BarLineScatterCandleBubbleRenderer.swift in Sources */,
+				8A24C33144B8294EB2B7C0B31760FF00 /* BubbleChartData.swift in Sources */,
+				35C893A623C4659672EA8064F900380C /* BubbleChartDataEntry.swift in Sources */,
+				D80419EBBBB8C1187D5470C4132E79A1 /* BubbleChartDataProvider.swift in Sources */,
+				7311D99BAE5580FE607B0D63C5D4C61A /* BubbleChartDataSet.swift in Sources */,
+				8C02467C8CB3B0B8B22F226F526955FE /* BubbleChartDataSetProtocol.swift in Sources */,
+				B34E117917C61A39427BE5EF4AB6203D /* BubbleChartRenderer.swift in Sources */,
+				F6386B82A265B52EDC0F198F7E716476 /* BubbleChartView.swift in Sources */,
+				1EA775F2F325FFB4DA9404757CDD84D9 /* CandleChartData.swift in Sources */,
+				8B00DE7904ED3D396A32C3EB1510F899 /* CandleChartDataEntry.swift in Sources */,
+				A02D7D35E53A452D4CB2C2F43A3BA698 /* CandleChartDataProvider.swift in Sources */,
+				B2947CD40C933580EE7F7DFEEDBC9D48 /* CandleChartDataSet.swift in Sources */,
+				668A625A6EF1024AB528E69C3F0582E5 /* CandleChartDataSetProtocol.swift in Sources */,
+				CDBC92DDBB254C7C2A39D860F35EB7B0 /* CandleStickChartRenderer.swift in Sources */,
+				F27C80EA69AE2186CDCA764F13ECC72F /* CandleStickChartView.swift in Sources */,
+				502A60F02317BDA638A5845807339B8D /* ChartAnimationEasing.swift in Sources */,
+				5FFE7C33D2E1B8F10291AC81EDC3102E /* ChartBaseDataSet.swift in Sources */,
+				F6B745B8BC7DD86AA254AF21F67CD824 /* ChartColorTemplates.swift in Sources */,
+				86BF9AFE9203F86F2170A4D87BD9F678 /* ChartData.swift in Sources */,
+				DA3BA6DEA953E8BB7337464772021E12 /* ChartDataEntry.swift in Sources */,
+				CB427A57798BFE8ED0EB28B494BDD40B /* ChartDataEntryBase.swift in Sources */,
+				2AF9FBDFA1B756F2B6681179B0043920 /* ChartDataProvider.swift in Sources */,
+				DDA8FEC7DD42C49ED50D937AEC9A6517 /* ChartDataSet.swift in Sources */,
+				309F55FDE8523279BCA367AE9692A911 /* ChartDataSetProtocol.swift in Sources */,
+				B0FB1DA56070848142745E03C6D650C1 /* ChartHighlighter.swift in Sources */,
+				6CC967C8EC85BFEFE03FB4438E156FA7 /* ChartLimitLine.swift in Sources */,
+				4DE400226CC4BA45A67B7E283C17665B /* Charts-dummy.m in Sources */,
+				8375F0ADD3828E70B9EF854235323EA5 /* ChartUtils.swift in Sources */,
+				E7C86A1023499AC085DA55ED888997BD /* ChartViewBase.swift in Sources */,
+				4D7C9C5993749B87873E06E32EBC59A6 /* ChevronDownShapeRenderer.swift in Sources */,
+				3BE0E4307F5559DB7904673407183368 /* ChevronUpShapeRenderer.swift in Sources */,
+				D4E31E99ED21D2830A2BDB4F01BA0DD4 /* CircleShapeRenderer.swift in Sources */,
+				8E6F3850F5437A298C6B7804C5649F8C /* CombinedChartData.swift in Sources */,
+				5E5717B9C5ADA13DB7D38909C7D84CA1 /* CombinedChartDataProvider.swift in Sources */,
+				5A59F409372934F3FA31E119B09BBA38 /* CombinedChartRenderer.swift in Sources */,
+				5B63C24795A5C8CD44B49A4CC09F897B /* CombinedChartView.swift in Sources */,
+				B5952276ACF56865A80A55084DB83988 /* CombinedHighlighter.swift in Sources */,
+				21C9DD88E5AB89F1564CD0CD0F1C828D /* ComponentBase.swift in Sources */,
+				8E2758C3812DEB316330BB5442F17A75 /* CrossShapeRenderer.swift in Sources */,
+				ACD84BB00BCB65DBE0BA1F7C6D7041FA /* DataApproximator.swift in Sources */,
+				4DFDCAF1106BB78B04FE56E220F0E0C9 /* DataApproximator+N.swift in Sources */,
+				3B558A010D9A7B87D05DA69BBCE8D978 /* DataRenderer.swift in Sources */,
+				B80B83FB25762D8C96B39921CB6C1461 /* DefaultAxisValueFormatter.swift in Sources */,
+				84824555742F29710A97AF4E73F7F5BD /* DefaultFillFormatter.swift in Sources */,
+				30BCB4B5A6A2F8B9FE24A5B25B0F34C0 /* DefaultValueFormatter.swift in Sources */,
+				F428D1D6B8D2BB28F55972F977A136D1 /* Description.swift in Sources */,
+				154E9D808FA99F14920524A9B584B7E7 /* Fill.swift in Sources */,
+				79C6E1640F2C232461B79FABE3F21E24 /* FillFormatter.swift in Sources */,
+				24F3377CFBA99B1EE597E2BE92C86D7B /* Highlight.swift in Sources */,
+				E9311E1F1CF20C5557FB5044EAF04BBB /* Highlighter.swift in Sources */,
+				B676E7BCA32ABC5513B9685137DFFB94 /* HorizontalBarChartRenderer.swift in Sources */,
+				4DABC7A57F3493872C1FB4AACB1C821B /* HorizontalBarChartView.swift in Sources */,
+				3B5A2C6A2724A5DD6E71073D156CF1FE /* HorizontalBarHighlighter.swift in Sources */,
+				0AC955AD8AB4BD73B0F5EAC039629459 /* IndexAxisValueFormatter.swift in Sources */,
+				C6E1A2A44131116E177DDC449F789F17 /* Legend.swift in Sources */,
+				E0FE7426E5BA3021D9ECD3E36AF41448 /* LegendEntry.swift in Sources */,
+				E1B74EE3ABD4D37B85BFC920396209E7 /* LegendRenderer.swift in Sources */,
+				2B946A1C3FF94ADA02AFCAA7BB4185EA /* LineChartData.swift in Sources */,
+				DDBF51A59ADD2E4CD668E66017DCC296 /* LineChartDataProvider.swift in Sources */,
+				24E36F411044CFFB42D0BCD779E979C1 /* LineChartDataSet.swift in Sources */,
+				384C13369B7A2BDDD164D6AD4ADB3ECD /* LineChartDataSetProtocol.swift in Sources */,
+				4D7801A3F7557191CCF27913BBBB7761 /* LineChartRenderer.swift in Sources */,
+				858BA36E4A8C07FDEF320398C5DB7576 /* LineChartView.swift in Sources */,
+				AAF322DAFB1A3755F5F981C8E1A9214E /* LineRadarChartDataSet.swift in Sources */,
+				5E65E5BF61DAAD2A8FF7ABE5E5D5835F /* LineRadarChartDataSetProtocol.swift in Sources */,
+				7ED9AC3CA2053BF216302BAB833288A0 /* LineRadarRenderer.swift in Sources */,
+				B12EB42A136DC66FAEAB5DE87D28BF92 /* LineScatterCandleRadarChartDataSet.swift in Sources */,
+				D9310492C0F83F4B46625CA0E3EA58CC /* LineScatterCandleRadarChartDataSetProtocol.swift in Sources */,
+				105533A5E1D4578E55EDF2A31BB92447 /* LineScatterCandleRadarRenderer.swift in Sources */,
+				018BF8FBDF193ED7E07CFA09C069686E /* Marker.swift in Sources */,
+				9C8E807BF910E4E1C1BC00D9C18EC75A /* MarkerImage.swift in Sources */,
+				6CDACE8F34573E0E5941AC734B42CAD7 /* MarkerView.swift in Sources */,
+				63D88B53093607F0D6020B1C159BAB05 /* MoveViewJob.swift in Sources */,
+				58BC3E050D8CC5CA52A61B2D00657252 /* PieChartData.swift in Sources */,
+				9C6A4F68C490B40A831C7148D767255D /* PieChartDataEntry.swift in Sources */,
+				F34785AA5312432BF5F8D5C28FB7A9EA /* PieChartDataSet.swift in Sources */,
+				4DEA56AF14AD2A9E0E156790D29A68C1 /* PieChartDataSetProtocol.swift in Sources */,
+				F60E4DD28F514BC98A9327ED64975743 /* PieChartRenderer.swift in Sources */,
+				BA5A9A2C0BF2314E56A6358FA19134CF /* PieChartView.swift in Sources */,
+				16061F2E55E9B419765F41212BEE61D2 /* PieHighlighter.swift in Sources */,
+				5FEAF1E2A5D375E62E65FFA5805E0C6C /* PieRadarChartViewBase.swift in Sources */,
+				47093CB54483F110C28D1DCE99D9D1B4 /* PieRadarHighlighter.swift in Sources */,
+				965E4BCB662E1A14C0DD445663AEBEAF /* Platform.swift in Sources */,
+				F8D702EB2EDF7FEB9779825AC7AA997F /* Platform+Accessibility.swift in Sources */,
+				8A68316B086901D0394B7FDD31A05F5C /* Platform+Color.swift in Sources */,
+				A744028299BFD7933AC4DACE65517875 /* Platform+Gestures.swift in Sources */,
+				4EB003A8A3C0CAB3AB7057ECB82DC22F /* Platform+Graphics.swift in Sources */,
+				66E0C0A0CA4FB0E15A6BF868A91EC2A7 /* Platform+Touch Handling.swift in Sources */,
+				67EBB70EB1E70C621F142A5CF286B71A /* RadarChartData.swift in Sources */,
+				A89A4547BF2E8ACB1B5655E75D12233B /* RadarChartDataEntry.swift in Sources */,
+				FF01A3BBE72818A07EF1D8976A14DE44 /* RadarChartDataSet.swift in Sources */,
+				ABC403EF9358580358F09F5FC001FFE4 /* RadarChartDataSetProtocol.swift in Sources */,
+				355DBBC45EB11D02E5F5338A0A9A0083 /* RadarChartRenderer.swift in Sources */,
+				93652DC7FAF224AA8B88DE936CBD4CDD /* RadarChartView.swift in Sources */,
+				4767D20CE0571326C85A111BDB0EB31C /* RadarHighlighter.swift in Sources */,
+				F4C3520BD924C0579B172C810155F4ED /* Range.swift in Sources */,
+				CF3A42168BFB46D951C6EEFC1C4F81AD /* Renderer.swift in Sources */,
+				D86169B4F4A211D13779797579B0AAB0 /* ScatterChartData.swift in Sources */,
+				64968BECFEF48C81F05483D28B367C9B /* ScatterChartDataProvider.swift in Sources */,
+				CB8B527449A10E4E29A050D1F864EF24 /* ScatterChartDataSet.swift in Sources */,
+				439B8643E95130E333D9E8F1E3131AB9 /* ScatterChartDataSetProtocol.swift in Sources */,
+				D1ADFA92CAD248A94806399F517137A9 /* ScatterChartRenderer.swift in Sources */,
+				3CF0A8404F1FE12CDDB4FF9B2DEFD8E5 /* ScatterChartView.swift in Sources */,
+				E6D9B5C3C6FDA9C3E0F5F73A8EA973CE /* Sequence+KeyPath.swift in Sources */,
+				694C691468616373C6AB8F5EADB7429A /* ShapeRenderer.swift in Sources */,
+				B75096C0FA2FE8B5D9EDC1CA3EA3929D /* SquareShapeRenderer.swift in Sources */,
+				A92C342FE495810FB7BD7F2661F1D19F /* Transformer.swift in Sources */,
+				07D60674A485B707499449AAD75BEE92 /* TransformerHorizontalBarChart.swift in Sources */,
+				112CFA23CA8ED99EB7960C665EC532CE /* TriangleShapeRenderer.swift in Sources */,
+				72B29E6952299AE86611C454D9BF18F3 /* ValueFormatter.swift in Sources */,
+				9A5764AF907D21C58AFD8C7F5A06D682 /* ViewPortHandler.swift in Sources */,
+				CD139B8178FFB7000F4D15211BEB3B57 /* ViewPortJob.swift in Sources */,
+				A0C5B87B74E5FA5BD5BA610D9EDE6A74 /* XAxis.swift in Sources */,
+				A683AC95820FC7528AB8366317014D92 /* XAxisRenderer.swift in Sources */,
+				B4D8B6469165B67A1558192A8660EBB3 /* XAxisRendererHorizontalBarChart.swift in Sources */,
+				D8CDCDC6E9E61BF2D83243DBE42F75A8 /* XAxisRendererRadarChart.swift in Sources */,
+				195A1AE5B047F1D361215841DF5D4FEE /* XShapeRenderer.swift in Sources */,
+				ABE5FA0848FCC8C56E743C2068A828B1 /* YAxis.swift in Sources */,
+				7ED7D12787CA2796F17108381B5C64DD /* YAxisRenderer.swift in Sources */,
+				FCA0A7D361BE4EB382CAB21710269C6D /* YAxisRendererHorizontalBarChart.swift in Sources */,
+				B49C86FFFA1E820617B514997075116B /* YAxisRendererRadarChart.swift in Sources */,
+				EDF7C156C6A5FF2EB35AAAAAC349EBF2 /* ZoomViewJob.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA97B4F00C89A7736386885665A1DF60 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19FDDED926D2E994434BFD65835416D4 /* Pods-LightAid-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF01EAE301448F7A7D1619E087A211DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB8E78763A22202685F7CE32562AF5C1 /* AnimatedImageView.swift in Sources */,
+				09192B77ABC2F79C57532C07873CCAA4 /* AuthenticationChallengeResponsable.swift in Sources */,
+				560139DC1963F53E657FBD48B5EAF6FF /* AVAssetImageDataProvider.swift in Sources */,
+				2C71ED6F5EAE4A5F08CB7372CAD44794 /* Box.swift in Sources */,
+				AE53233C2A67F27070D1148022969D83 /* CacheSerializer.swift in Sources */,
+				7A991FFEE8E2A3FA80F0F95632F1B79F /* CallbackQueue.swift in Sources */,
+				6137AEB82F4180966B18E86D7E4DD91A /* CPListItem+Kingfisher.swift in Sources */,
+				1E470EEABA47A7B2C49FE20F548987E9 /* Delegate.swift in Sources */,
+				E9E9D63D89BEB36DDDD4820C4CD48B20 /* DiskStorage.swift in Sources */,
+				DD2344084F86082661E707A9FD69828F /* DisplayLink.swift in Sources */,
+				8A5C7885D6D75AA12C5548E9A14BA28E /* Documentation.docc in Sources */,
+				41E1AE5EE2CD472911DCE99C487AFD76 /* ExtensionHelpers.swift in Sources */,
+				4AF75C9F10179497FB513FCD4A5410B5 /* Filter.swift in Sources */,
+				0BB94341C315EDD973B186594D877C6C /* FormatIndicatedCacheSerializer.swift in Sources */,
+				6725B315DB953157A7C3A40743F97846 /* GIFAnimatedImage.swift in Sources */,
+				04118F7F57DE8494C46620F76D646665 /* GraphicsContext.swift in Sources */,
+				5755BE9B45D8319F8DBB7BDC4647539F /* HasImageComponent+Kingfisher.swift in Sources */,
+				F5BD70A47B89A45BC1906A6279DE639F /* Image.swift in Sources */,
+				B387F2AA0E17C4F77DF8A6371F5878A5 /* ImageBinder.swift in Sources */,
+				51BFF4D8FABE47543CE52F7E52D72364 /* ImageCache.swift in Sources */,
+				1C1DE77B23F40F6092BBE0209EF58562 /* ImageContext.swift in Sources */,
+				0010277BD97F12014194C926DCDD31EE /* ImageDataProcessor.swift in Sources */,
+				A7FC6B568A74F62C4D2D89B687E777D1 /* ImageDataProvider.swift in Sources */,
+				22E714DC4826027F9198894D393805C7 /* ImageDownloader.swift in Sources */,
+				BC3907184E19181D806915F8B778CE47 /* ImageDownloader+LivePhoto.swift in Sources */,
+				1A4AE218B16EB4DE4E2D7686923401CB /* ImageDownloaderDelegate.swift in Sources */,
+				80DB5AAFEEEF5DEBF104BE8AB86F94BD /* ImageDrawing.swift in Sources */,
+				AA986A85530FF57D5091E874DF2E30E5 /* ImageFormat.swift in Sources */,
+				5DA94261FA378A61307D58D39678A959 /* ImageModifier.swift in Sources */,
+				5D4D5D9E717CD286A25A659D9B91A639 /* ImagePrefetcher.swift in Sources */,
+				A66E61DC93412700DCA074CE75CAD4A1 /* ImageProcessor.swift in Sources */,
+				358DF8E0F1E17E456734FF68791278A9 /* ImageProgressive.swift in Sources */,
+				E2A76255653AAF28EEEE880BC3386EDD /* ImageTransition.swift in Sources */,
+				02FBD3FC97BADB5C4EB52AAC89FA8FE9 /* ImageView+Kingfisher.swift in Sources */,
+				1705776A69DF89D0CD46D64A3D97DDE4 /* Indicator.swift in Sources */,
+				D228176F3202940A6D181B3C667D7CEA /* KF.swift in Sources */,
+				855640112E91D5A6B7CAE0012E70A39C /* KFAnimatedImage.swift in Sources */,
+				E88D85E8EC30AFD3CB12105953F8050B /* KFImage.swift in Sources */,
+				DD373D2B6AADBABC21DBF8A027C81CB1 /* KFImageOptions.swift in Sources */,
+				EFBED27CD8B7EFD0D60670DEDC808EE4 /* KFImageProtocol.swift in Sources */,
+				456A03AFFEA10BFE7C6589FEE345EB42 /* KFImageRenderer.swift in Sources */,
+				53BB69E785C5011F3AFDDAE12628C384 /* KFOptionsSetter.swift in Sources */,
+				163112D55804003D56A8540D88D6CD29 /* Kingfisher.swift in Sources */,
+				7766B7C92044B6FF250CFBBCF03C703F /* Kingfisher-dummy.m in Sources */,
+				794B520E3DA0BBBFF2D2EE3A03C58C58 /* KingfisherError.swift in Sources */,
+				9346183E25AD540097863060063B003D /* KingfisherManager.swift in Sources */,
+				68FD4892AA4BD74DFEC09F09D692A54C /* KingfisherManager+LivePhoto.swift in Sources */,
+				0B9C62365FF94838D433196A427F95AC /* KingfisherOptionsInfo.swift in Sources */,
+				99C9850217ECFA9CA0BC427E35D00C54 /* LivePhotoSource.swift in Sources */,
+				D2E6DA2BCC2DA104BFB99ACB507F4DF0 /* MemoryStorage.swift in Sources */,
+				A8FB98AE9694F7035FBE9548146CEF0A /* NetworkMetrics.swift in Sources */,
+				79D098AB5D3E268881BF2647B7EC035F /* NetworkMonitor.swift in Sources */,
+				EDF1CD5A6D8C48F6713A497C980849FE /* NSButton+Kingfisher.swift in Sources */,
+				DFD78FCA18371FABB44164BD678E8493 /* NSTextAttachment+Kingfisher.swift in Sources */,
+				1B0D8C7663C5FBDFB4344798B2374A7C /* PHLivePhotoView+Kingfisher.swift in Sources */,
+				8D3DDDA4A820F158265F426EDD3CE920 /* PhotosPickerItemImageDataProvider.swift in Sources */,
+				BCEB27754A0A7994FA44E2B816324133 /* PHPickerResultImageDataProvider.swift in Sources */,
+				612EF60A012BA1188E98F8FBE53E7AFD /* Placeholder.swift in Sources */,
+				226EF0CD2057A8928B01B3B3D36D8ABD /* RedirectHandler.swift in Sources */,
+				1B204084CAE9A0D646473D2978A75B1C /* RequestModifier.swift in Sources */,
+				1942F9CC31F581A14804847A49431A5A /* Resource.swift in Sources */,
+				1808CF5B1ACA0E2C2AEB9AE583725506 /* Result.swift in Sources */,
+				49263083275393BC28D36B591220EB17 /* RetryStrategy.swift in Sources */,
+				E193644F1513BBFB3E9FFF9F5BCF6BAD /* Runtime.swift in Sources */,
+				FC916AF281E83677B7C38EF2F3AD005D /* SessionDataTask.swift in Sources */,
+				94B20BC98857F82BED3407F9946CE556 /* SessionDelegate.swift in Sources */,
+				8810ADDA56B49D7C3BAAB3E0F27C8DD5 /* SizeExtensions.swift in Sources */,
+				9367ED01C5412C9292D1828A0CDBF0AB /* Source.swift in Sources */,
+				D2D1BDEEB3A9EFCDAF5C380A58B6F73D /* Storage.swift in Sources */,
+				5136BB512E47F0ABDA9D8879E62CCE32 /* String+SHA256.swift in Sources */,
+				316A5EF087561EBA782AA6BA079C6666 /* UIButton+Kingfisher.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1791417948490446543658B37EBBD398 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Kingfisher;
+			target = E8022D22FAA6690B5E1C379C1BCE1491 /* Kingfisher */;
+			targetProxy = C6D97358BFB532793BA7831B5E210DBC /* PBXContainerItemProxy */;
+		};
+		4857091B37BCC8E9542B0961FD18DBA4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Kingfisher-Kingfisher";
+			target = 9828BBC09E9FB1238624113D7456E59E /* Kingfisher-Kingfisher */;
+			targetProxy = B555A82CB852F3D4A0DCADE3A9EAF609 /* PBXContainerItemProxy */;
+		};
+		781793DF27985C930E4FBA6B61AC22FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Charts;
+			target = BF03B0B2B8B052092CB5F90CC5FB3757 /* Charts */;
+			targetProxy = 3C03C057195B4C6260364863B21A02DD /* PBXContainerItemProxy */;
+		};
+		A48B99974DC14037B063B34458BE0ABE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SwiftAlgorithms;
+			target = 2C511EE63C6E7D5843B971D1E441119E /* SwiftAlgorithms */;
+			targetProxy = 8ABF41644D1B4D538BB5BCEB700AED17 /* PBXContainerItemProxy */;
+		};
+		E44DFE6CFBE8E332E34A09728913E389 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SwiftAlgorithms;
+			target = 2C511EE63C6E7D5843B971D1E441119E /* SwiftAlgorithms */;
+			targetProxy = 07D2F57CAA3F236370966697E1DA13A0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		04FBC5926FBCDF8DED826E41CCB15F81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0A4C53E8D4959B2DD73C3E3951BB0313 /* Kingfisher.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Kingfisher/Kingfisher-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Kingfisher/Kingfisher-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Kingfisher/Kingfisher.modulemap";
+				PRODUCT_MODULE_NAME = Kingfisher;
+				PRODUCT_NAME = Kingfisher;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		1305D60D41C068398594E5C473C19073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C92EC9F79B7272B164E13606D46FDA87 /* Pods-LightAid.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-LightAid/Pods-LightAid-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-LightAid/Pods-LightAid.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		15C97D5B5413EEEE698FF82163482187 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0032F1416DBD8149432F7EA87FA70BE /* SwiftAlgorithms.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SwiftAlgorithms/SwiftAlgorithms-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/SwiftAlgorithms/SwiftAlgorithms-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/SwiftAlgorithms/SwiftAlgorithms.modulemap";
+				PRODUCT_MODULE_NAME = Algorithms;
+				PRODUCT_NAME = Algorithms;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		48BA139C60520A3D7BB2B206CB33A66D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0A4C53E8D4959B2DD73C3E3951BB0313 /* Kingfisher.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Kingfisher";
+				IBSC_MODULE = Kingfisher;
+				INFOPLIST_FILE = "Target Support Files/Kingfisher/ResourceBundle-Kingfisher-Kingfisher-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = Kingfisher;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		4BC7450F9457737EE3E637BA155B56F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		53CEF546887F4BD48890477E27F10824 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4C39E498AEEABD34F25642BB6C9FCF79 /* Charts.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Charts/Charts-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Charts/Charts-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Charts/Charts.modulemap";
+				PRODUCT_MODULE_NAME = Charts;
+				PRODUCT_NAME = Charts;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.7;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		6BD90CE3D87F0971627FFB9240096E54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C794A8AE49C0EB486F4007102C306AD8 /* SwiftAlgorithms.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SwiftAlgorithms/SwiftAlgorithms-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/SwiftAlgorithms/SwiftAlgorithms-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/SwiftAlgorithms/SwiftAlgorithms.modulemap";
+				PRODUCT_MODULE_NAME = Algorithms;
+				PRODUCT_NAME = Algorithms;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		6FBBCA1AC4B1586BAD862720CA38EB6C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F63F5D3631092D167FEEC7FE35699384 /* Kingfisher.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Kingfisher/Kingfisher-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Kingfisher/Kingfisher-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Kingfisher/Kingfisher.modulemap";
+				PRODUCT_MODULE_NAME = Kingfisher;
+				PRODUCT_NAME = Kingfisher;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		8B5A46FF8D3C1289CDEE3BAFACABCD2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		9860A5C61B392924BB83513CC942D5CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 04B553E6E3ED9B0AC880E1CB14AD6E35 /* Pods-LightAid.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-LightAid/Pods-LightAid-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-LightAid/Pods-LightAid.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B231EF282C78213AD2A46695CF5E52BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F63F5D3631092D167FEEC7FE35699384 /* Kingfisher.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Kingfisher";
+				IBSC_MODULE = Kingfisher;
+				INFOPLIST_FILE = "Target Support Files/Kingfisher/ResourceBundle-Kingfisher-Kingfisher-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = Kingfisher;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		D244B521EAFD69823BA73016858C153F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BD950CC00C57D88260936EDB71B3F7F1 /* Charts.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Charts/Charts-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Charts/Charts-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Charts/Charts.modulemap";
+				PRODUCT_MODULE_NAME = Charts;
+				PRODUCT_NAME = Charts;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.7;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00542D245018D0EAE33A6B5F4ADE13B7 /* Build configuration list for PBXNativeTarget "Charts" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53CEF546887F4BD48890477E27F10824 /* Debug */,
+				D244B521EAFD69823BA73016858C153F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		44714EB2FF8B3275CD09FD23191102B0 /* Build configuration list for PBXNativeTarget "SwiftAlgorithms" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BD90CE3D87F0971627FFB9240096E54 /* Debug */,
+				15C97D5B5413EEEE698FF82163482187 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BC7450F9457737EE3E637BA155B56F7 /* Debug */,
+				8B5A46FF8D3C1289CDEE3BAFACABCD2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B308985D0D64338346F4E1D98998573F /* Build configuration list for PBXNativeTarget "Kingfisher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04FBC5926FBCDF8DED826E41CCB15F81 /* Debug */,
+				6FBBCA1AC4B1586BAD862720CA38EB6C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1C7FC48D9B5A854977A31D06C3C4EB1 /* Build configuration list for PBXNativeTarget "Kingfisher-Kingfisher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48BA139C60520A3D7BB2B206CB33A66D /* Debug */,
+				B231EF282C78213AD2A46695CF5E52BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C83671CFDD5CA649AB595ADA6385B47A /* Build configuration list for PBXNativeTarget "Pods-LightAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9860A5C61B392924BB83513CC942D5CE /* Debug */,
+				1305D60D41C068398594E5C473C19073 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
